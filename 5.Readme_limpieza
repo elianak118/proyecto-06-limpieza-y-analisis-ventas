@@ -1,0 +1,54 @@
+# Limpieza y preparación de datos con Python
+
+## Objetivo
+Realizar un proceso de limpieza y preparación de una base de datos de ventas para garantizar la calidad y confiabilidad de la información antes de su análisis mediante SQL.
+
+## Herramientas utilizadas
+- Python
+- Pandas
+- Google Colab
+
+## 1. Exploración inicial
+
+Se analizaron 1.470 registros y 14 columnas.
+
+Durante la exploración se identificaron:
+
+- 17 filas completamente duplicadas.
+- 20 identificadores duplicados.
+- 43 valores faltantes.
+- Diferencias de escritura en sedes, categorías y medios de pago.
+- Columnas numéricas almacenadas como texto.
+
+## 2. Proceso de limpieza
+
+Se realizaron las siguientes actividades:
+
+- Revisión y tratamiento de registros duplicados.
+- Estandarización de nombres y categorías.
+- Revisión de valores faltantes.
+- Conversión y validación de tipos de datos.
+- Revisión de cantidades y campos financieros.
+
+## 3. Resultado de la limpieza
+
+| Indicador | Resultado |
+|---|---:|
+| Registros originales | 1.470 |
+| Registros finales | 1.450 |
+| Identificadores únicos | 1.450 |
+| Errores financieros en validación final | 0 |
+
+## 4. Validación
+
+Se verificó la consistencia de los valores de ventas netas, costos y utilidades, así como la unicidad de los identificadores.
+
+## 5. Archivo de trabajo
+
+El archivo `limpieza_ventas.ipynb` contiene el código Python ejecutado en Google Colab y los resultados del proceso.
+
+## Conclusión
+
+La limpieza permitió preparar una base de datos estructurada y validada para continuar con el análisis comercial y financiero mediante consultas SQL en MySQL.
+
+**Nota:** Los datos utilizados son ficticios y tienen fines educativos y demostrativos.
