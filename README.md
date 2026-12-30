@@ -15,9 +15,8 @@ Transformar datos originales en información estructurada y confiable que permit
 - **Python:** exploración, limpieza y preparación de datos.
 - **Pandas:** manipulación y transformación de información.
 - **Google Colab:** entorno de desarrollo para Python.
-- **MySQL:** consultas y análisis de datos.
 - **phpMyAdmin:** administración y consulta de la base de datos.
-- **GitHub:** documentación y presentación del proyecto.
+
 
 ## Desarrollo del proyecto
 
