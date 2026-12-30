@@ -1,0 +1,57 @@
+# Análisis comercial y financiero con SQL
+
+## 1. Objetivo
+
+Analizar la información de ventas mediante consultas SQL en MySQL para identificar el comportamiento comercial, evaluar resultados financieros y generar indicadores útiles para la toma de decisiones.
+
+## 2. Herramientas utilizadas
+
+- MySQL
+- phpMyAdmin
+- SQL
+
+## 3. Consultas realizadas
+
+Se desarrollaron ocho consultas para analizar diferentes aspectos del negocio:
+
+| N.º | Consulta | Objetivo |
+|---:|---|---|
+| 1 | Ventas totales por asesor | Identificar el desempeño comercial de cada asesor. |
+| 2 | Ventas totales por categoría | Reconocer las categorías con mayores ingresos. |
+| 3 | Ticket promedio por asesor | Comparar el valor promedio de las ventas por asesor. |
+| 4 | Top 10 ventas de mayor valor | Identificar las transacciones de mayor importe. |
+| 5 | Ventas totales por sede | Comparar el desempeño comercial de las sedes. |
+| 6 | Ventas por medio de pago | Analizar los ingresos según el medio de pago. |
+| 7 | Utilidad y margen por categoría | Evaluar la rentabilidad de las categorías. |
+| 8 | Indicadores generales del negocio | Obtener una visión global del comportamiento comercial y financiero. |
+
+## 4. Principales resultados
+
+- **Asesor con mayores ventas:** Santiago Díaz, con $391.737.430.
+- **Categoría con mayor utilidad:** Computadores, con $274.739.729,96.
+- **Categoría con mayor margen:** Almacenamiento, con 26,61 %.
+- **Sede con mayores ventas:** Norte, con $765.414.960.
+- **Medio de pago con mayores ingresos:** Transferencia, con $458.100.130.
+- **Venta individual de mayor valor:** V01182, por $12.825.000.
+
+## 5. Indicadores generales
+
+| Indicador | Resultado |
+|---|---:|
+| Transacciones | 1.450 |
+| Unidades vendidas | 2.525 |
+| Ventas totales | $2.083.341.470 |
+| Costos totales | $1.554.858.225,06 |
+| Utilidad total reportada | $528.483.248,16 |
+| Ticket promedio | $1.436.787,22 |
+| Margen de utilidad | 25,37 % |
+
+## 6. Evidencias
+
+En este repositorio se incluyen capturas de pantalla de las ocho consultas ejecutadas en MySQL, con sus respectivos resultados.
+
+## 7. Conclusión
+
+El análisis mediante SQL permitió identificar los principales resultados comerciales y financieros del negocio, comparar el desempeño de asesores y sedes, reconocer categorías rentables y obtener indicadores generales para apoyar la toma de decisiones.
+
+**Nota:** Los datos utilizados son ficticios y tienen fines educativos y demostrativos.
