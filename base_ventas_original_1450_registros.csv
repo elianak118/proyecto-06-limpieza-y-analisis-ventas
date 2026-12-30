@@ -1,0 +1,1471 @@
+﻿id_venta,fecha,sede,asesor,categoria,producto,cantidad,precio_unitario,descuento,venta_neta,costo_unitario,costo_total,utilidad_bruta,medio_pago
+V01329,2026-08-21,Sur,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.1,43200.0,31013.26,31013.26,12186.74,Tarjeta crédito
+V00726,2026-08-25,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,3.0,980000,0.05,2793000.0,783202.01,2349606.03,443393.97,Efectivo
+V00075,2026-01-11,Sur,Andrés Ruiz,Redes,Router WiFi,2.0,230000,0.0,460000.0,151770.59,303541.18,156458.82,Tarjeta débito
+V01133,2026-03-27,Norte,Julián Pérez,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,115442.07,115442.07,49557.93,Transferencia
+V01043,2026-04-18,Centro,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,2360320.16,2360320.16,429679.84,Transferencia
+V01227,2026-05-15,Sur,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,50267.46,50267.46,14732.54,Transferencia
+V00671,2026-08-09,Norte,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,43761.34,43761.34,21238.66,PSE
+V00721,2026-03-02,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,514113.58,$ 514.114,155186.42,PSE
+V01264,2026-12-08,Sur,Camila Torres,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,33842.35,67684.7,18715.3,PSE
+V00413,2026-02-21,Centro,Santiago Díaz,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,937015.37,1874030.74,425969.26,Tarjeta débito
+V00571,2026-01-23,Sur,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.03,63050.0,45114.91,45114.91,17935.09,Transferencia
+V00974,2026-03-27,Centro,Santiago Díaz,Accesorios,Webcam HD,1.0,165000,0.03,160050.0,103019.96,103019.96,57030.04,Transferencia
+V00267,2026-03-13,Norte,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,734938.57,734938.57,300061.43,Tarjeta débito
+V01040,2026-07-12,Sur,Camila Torres, accesorios ,PC Escritorio,1.0,2450000,0.0,2450000.0,1691967.42,1691967.42,758032.58,Transferencia
+V00482,2026-12-26,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.05,1092500.0,771129.81,771129.81,321370.19,Efectivo
+V00650,2026-02-10,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,$ 518.293,518293.41,171706.59,Efectivo
+V00378,2026-10-03,Sur,Andrés Ruiz,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,860323.58,1720647.16,579352.84,Tarjeta crédito
+V00283,2026-01-17,Sur,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,757636.03,757636.03,$ 124.364,PSE
+V00944,2026-09-10,Norte,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,209271.46,418542.92,221457.08,Tarjeta débito
+V00856,2026-08-01,Centro,Natalia Rojas,Accesorios,Mouse óptico,3.0,45000,0.03,130950.0,34457.45,103372.35,27577.65,PSE
+V00663,2026-09-05,Centro,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.1,576000.0,219180.29,438360.58,137639.42,PSE
+V01231,2026-09-19,Norte,Santiago Díaz,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,32212.76,32212.76,11437.24,Efectivo
+V01018,2026-07-22,Norte,Natalia Rojas,Computadores,PC Escritorio,2.0,2450000,0.03,4753000.0,1708745.21,3417490.42,1335509.58,Efectivo
+V00705,2026-09-19,Sur,Andrés Ruiz,Redes,Switch 8 puertos,1.0,$ 185.000,0.1,166500.0,128911.23,128911.23,37588.77,Transferencia
+V00501,2026-09-13,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,489637.6,489637.6,165862.4,Efectivo
+V01271,2026-01-09,Norte,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.0,230000.0,151950.86,151950.86,78049.14,Transferencia
+V00616,2026-02-12,Centro,Camila Torres,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,231934.9,231934.9,78465.1,PSE
+V00301,2026-12-09,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,3.0,320000,0.0,960000.0,258892.04,776676.12,183323.88,Transferencia
+V00183,2026-12-14,Norte,Camila Torres,Redes,Adaptador de red,1.0,65000,0.0,65000.0,41528.58,41528.58,23471.42,Tarjeta crédito
+V00680,2026-02-20,Norte,Julián Pérez,Accesorios,Webcam HD,1.0,165000,0.03,160050.0,119081.83,119081.83,40968.17,PSE
+V01241,2026-10-17,Centro,Santiago Díaz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,32540.7,65081.4,$ 30.919,Tarjeta débito
+V00058,2026-12-12,Centro,Natalia Rojas,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,795400.0,290426.45,580852.9,214547.1,Transferencia
+V01392,2026-01-17,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,467930.68,467930.68,222069.32,Tarjeta débito
+V01406,2026-06-03,Norte,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1972761.78,1972761.78,477238.22,Tarjeta débito
+V00043,2026-06-20,Centro,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1540602.51,1540602.51,909397.49,Tarjeta crédito
+V00976,2026-08-10,Norte,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,2447530.31,2447530.31,342469.69,PSE
+V00404,2026-02-01,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,444560.55,444560.55,245439.45,Tarjeta débito
+V00477,2026-05-29,Norte,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,781586.52,781586.52,368413.48,PSE
+V00262,2026-03-31,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,329084.84,658169.68,161830.32,Efectivo
+V00305,2026-02-19,Sur,Andrés Ruiz,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,262975.35,525950.7,294049.3,Tarjeta débito
+V01295,2026-08-24,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,31480.19,31480.19,16519.81,Tarjeta crédito
+V00963,2026-09-02,Norte,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2484468.78,2484468.78,615531.22,Tarjeta débito
+V01374,2026-04-16,Centro,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,525449.64,525449.64,176550.36,Tarjeta crédito
+V00464,2026-01-14,Sur,Julián Pérez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,31103.32,62206.64,24193.36,Tarjeta crédito
+V01288,2026-03-18,Centro,Natalia Rojas,Accesorios,Webcam HD,3.0,165000,0.05,470250.0,105633.1,316899.3,153350.7,Transferencia
+V00543,2026-04-05,Centro,Natalia Rojas,Monitores,Monitor 27 pulgadas,3.0,980000,0.05,2793000.0,635521.2,1906563.6,886436.4,Tarjeta crédito
+V00225,2026-10-22,Centro,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.03,63050.0,50299.14,50299.14,12750.86,Tarjeta crédito
+V00931,2026-11-01,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,533116.45,533116.45,87883.55,Tarjeta crédito
+V01140,2026-09-08, centro ,Santiago Díaz,Monitores,Monitor 27 pulgadas,4.0,980000,0.1,3528000.0,675921.42,2703685.68,824314.32,Tarjeta crédito
+V00657,2026-06-15,Sur,Andrés Ruiz,Accesorios,Webcam HD,2.0,165000,0.03,320100.0,129563.11,259126.22,60973.78,PSE
+V00261,2026-02-15,Sur,Natalia Rojas,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,100198.42,100198.42,24801.58,Tarjeta débito
+V01137,2026-09-14,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,429571.13,1288713.39,781286.61,Tarjeta crédito
+V00235,2026-08-27,Centro,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,670146.71,670146.71,309853.29,Transferencia
+V00911,2026-09-25,Centro,Camila Torres,Accesorios,Webcam HD,4.0,165000,0.1,594000.0,122983.03,491932.12,102067.88,Transferencia
+V01270,2026-10-23,Sur,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,690280.79,690280.79,191719.21,Tarjeta débito
+V00707,2026-06-08,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,485702.27,971404.54,408595.46,Tarjeta crédito
+V00443,2026-02-04,Centro,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.1,43200.0,38536.07,38536.07,4663.93,PSE
+V00719,2026-03-08,Sur,Natalia Rojas,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,86346.33,86346.33,32403.67,Transferencia
+V00364,2026-07-04,Norte,Laura Gómez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,118153.58,118153.58,66846.42,Tarjeta crédito
+V00665,2026-03-03,Centro,Santiago Díaz,Accesorios,Diadema USB,3.0,125000,0.03,363750.0,87913.04,263739.12,100010.88,PSE
+V00617,2026-05-07,Sur,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.03,1338600.0,470493.15,940986.3,397613.7,Transferencia
+V01291,2026-03-09,Norte,Camila Torres,Redes,Adaptador de red,4.0,65000,0.0,$ 260.000,46117.24,184468.96,75531.04,Tarjeta crédito
+V00579,2026-04-28,Norte,Santiago Díaz,Redes,Router WiFi,3.0,230000,0.1,621000.0,148077.95,444233.85,176766.15,Tarjeta débito
+V00320,2026-06-16,Norte,Laura Gómez,Computadores,Portátil HP,2.0,3100000,0.05,5890000.0,2292787.15,4585574.3,1304425.7,Tarjeta crédito
+V00907,2026-06-22,Norte,Laura Gómez,Redes,Router WiFi,2.0,230000,0.05,437000.0,146957.75,293915.5,143084.5,PSE
+V01205,2026-03-07,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,3.0,410000,0.03,1193100.0,293302.67,879908.01,313191.99,PSE
+V01430,2026-05-15,Sur,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1804558.53,3609117.06,1290882.94,Efectivo
+V01201,2026-07-05,Norte,Camila Torres,Redes,Adaptador de red,1.0,65000,0.0,65000.0,48622.31,48622.31,16377.69,Tarjeta débito
+V00212,2026-06-17,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,499605.27,499605.27,280394.73,Tarjeta crédito
+V00311,2026-04-02,Norte,Laura Gómez,Redes,Switch 8 puertos,3.0,185000,0.05,527250.0,139050.04,417150.12,110099.88,Tarjeta débito
+V00882,2026-02-26,Sur,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,206311.39,206311.39,113688.61,Transferencia
+V00361,2026-09-11,Norte,Camila Torres,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1923175.35,1923175.35,453324.65,Tarjeta crédito
+V01387,2026-06-27,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,234666.4,234666.4,75733.6,Efectivo
+V00033,2026-10-05,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,507726.88,507726.88,182273.12,Tarjeta crédito
+V00713,2026-03-24,Sur,Camila Torres,Accesorios,Teclado inalámbrico,1.0,95000,0.03,92150.0,77780.97,77780.97,14369.03,PSE
+V00386,2026-05-11,Centro,Natalia Rojas,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2149966.42,6449899.26,2850100.74,Efectivo
+V00127,2026-06-03,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,564095.93,564095.93,125904.07,Tarjeta crédito
+V00743,2026-08-22,Norte,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,228369.66,228369.66,59630.34,Transferencia
+V00852,2026-02-12,Sur,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,210925.8,421851.6,218148.4,Efectivo
+V01442,2026-04-23,Norte,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,250459.19,250459.19,37540.81,Tarjeta crédito
+V00884,2026-07-28,Norte,Julián Pérez,Impresoras,Impresora láser,2.0,1150000,0.03,2231000.0,764950.89,1529901.78,701098.22,Tarjeta débito
+V00351,2026-10-06,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,276166.89,276166.89,133833.11,Efectivo
+V01114,2026-04-14,Centro,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,604095.91,1208191.82,351808.18,Tarjeta débito
+V00468,2026-06-07,Norte,Camila Torres, accesorios ,Switch 8 puertos,2.0,185000,0.0,370000.0,127845.49,255690.98,114309.02,Tarjeta crédito
+V00715,2026-07-14,Centro,Julián Pérez,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,65033.62,65033.62,29966.38,PSE
+V00503,2026-12-02,Sur,Julián Pérez,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,300311.27,300311.27,89188.73,Tarjeta crédito
+V00513,2026-12-26,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,708009.75,1416019.5,347980.5,PSE
+V00523,2026-05-31,Norte,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.1,58500.0,52835.77,52835.77,5664.23,Efectivo
+V01156,2026-01-02,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,4.0,780000,0.0,3120000.0,609378.15,2437512.6,682487.4,Transferencia
+V00161,2026-06-29,Centro,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,$ 2.850.000,0.0,2850000.0,2292276.39,2292276.39,557723.61,Tarjeta débito
+V00987,2026-01-24,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,761437.62,761437.62,218562.38,Tarjeta débito
+V01407,2026-12-03,Sur,Laura Gómez,monitores ,Monitor 27 pulgadas,3.0,980000,0.1,2646000.0,693669.45,2081008.35,564991.65,Transferencia
+V00157,2026-07-01,Sur,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.1,738000.0,264222.97,$ 528.446,209554.06,Efectivo
+V01363,2026-07-17,Centro,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2033845.72,2033845.72,816154.28,Efectivo
+V00958,2026-12-01,Centro,Laura Gómez,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,734444.93,1468889.86,491110.14,
+V00209,2026-01-25,Sur,Camila Torres,Accesorios,Teclado inalámbrico,2.0,95000,0.0,190000.0,64336.11,128672.22,61327.78,Tarjeta crédito
+V00764,2026-12-27,Norte,Laura Gómez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,35214.24,35214.24,12785.76,PSE
+V01376,2026-06-11,Sur,Laura Gómez,Impresoras,Impresora láser,3.0,1150000,0.1,3105000.0,767882.48,2303647.44,801352.56,Tarjeta débito
+V01215,2026-09-05,Norte,Camila Torres,Accesorios,Mouse óptico,3.0,45000,0.0,135000.0,30510.58,91531.74,43468.26,Tarjeta débito
+V00587,2026-02-16,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,593365.02,593365.02,108634.98,PSE
+V00087,2026-05-05,Norte,Santiago Díaz,monitores ,Impresora multifuncional,1.0,780000,0.0,780000.0,546686.58,546686.58,233313.42,PSE
+V00015,2026-09-28,Norte,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,262151.77,262151.77,41848.23,Efectivo
+V00753,2026-11-22,Centro,Andrés Ruiz,Computadores,Portátil Lenovo,3.0,2850000,0.05,8122500.0,2281855.92,6845567.76,1276932.24,Tarjeta débito
+V00723,2026-09-17,Sur,Camila Torres,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,126087.58,126087.58,58912.42,Efectivo
+V01177,2026-12-23,Centro,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.1,$ 1.035.000,778099.17,778099.17,256900.83,PSE
+V01129,2026-01-04,Centro,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,34006.66,34006.66,13993.34,Efectivo
+V00890,2026-04-29,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,703510.91,703510.91,276489.09,Efectivo
+V00720,2026-11-09,Centro,Santiago Díaz,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,795400.0,320454.39,640908.78,154491.22,Tarjeta crédito
+V01244,2026-09-26,Norte,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,$ 389.500,291546.16,291546.16,97953.84,Tarjeta débito
+V00952,2026-02-09,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,452718.5,452718.5,202781.5,Efectivo
+V00524,2026-08-08,Norte,Natalia Rojas,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,479853.36,959706.72,420293.28,Tarjeta crédito
+V00955,2026-08-20,Norte,Santiago Díaz,Redes,Router WiFi,1.0,230000,0.0,230000.0,172783.95,172783.95,57216.05,PSE
+V01332,2026-04-03,Centro,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,524471.17,524471.17,255528.83,Transferencia
+V00586,2026-07-24,Norte,Santiago Díaz,Redes,Router WiFi,4.0,230000,0.0,920000.0,188453.59,753814.36,166185.64, efectivo
+V00637,2026-01-22,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,198971.51,198971.51,121028.49,Transferencia
+V01090,2026-06-06,Sur,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,619905.03,619905.03,121094.97,Transferencia
+V00296,2026-08-29,Norte,Andrés Ruiz,Accesorios,Diadema USB,1.0,125000,0.03,121250.0,89150.1,89150.1,32099.9,tarjeta crédito
+V00899,2026-10-26,Centro,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1689949.63,1689949.63,760050.37,Tarjeta crédito
+V00848,2026-12-28,Norte,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.05,2327500.0,1681327.52,1681327.52,646172.48,Tarjeta crédito
+V00660,2026-12-20,Norte,Natalia Rojas,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,28095.31,28095.31,16904.69,PSE
+V00820,2026-03-29,Sur,Natalia Rojas,Almacenamiento,Disco SSD 1TB,2.0,320000,0.1,576000.0,259376.65,518753.3,57246.7,Tarjeta débito
+V00613,2026-05-19,Norte,Camila Torres,Redes,Switch 8 puertos,2.0,185000,0.05,351500.0,138551.84,277103.68,74396.32,PSE
+V00895,2026-12-04,Norte,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,753679.91,753679.91,396320.09,Tarjeta débito
+V01115,2026-06-22,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,564322.11,564322.11,125677.89,Efectivo
+V01149,2026-09-07,Centro,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,446337.82,446337.82,174662.18,Efectivo
+V01409,2026-10-29,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,738436.96,738436.96,241563.04,Tarjeta crédito
+V01257,2026-06-23,Sur,Laura Gómez,Computadores,Portátil Lenovo,4.0,2850000,0.0,11400000.0,2076151.0,8304604.0,3095396.0,Tarjeta débito
+V00173,2026-03-28,Centro,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,789605.78,1579211.56,720788.44,Efectivo
+V01351,2026-11-26,Sur,Laura Gómez,,Webcam HD,1.0,165000,0.0,$ 165.000,111706.22,111706.22,53293.78,Transferencia
+V00999,2026-11-30,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,3.0,780000,0.05,2223000.0,606581.29,1819743.87,403256.13,Tarjeta crédito
+V01213,2026-09-26,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,520884.06,1041768.12,338231.88,Efectivo
+V01324,2026-08-09,Centro,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.0,65000.0,52769.09,52769.09,12230.91,Transferencia
+V01069,2026-04-10,Sur,Natalia Rojas,Accesorios,Teclado inalámbrico,2.0,95000,0.0,190000.0,64420.95,128841.9,61158.1,Tarjeta crédito
+V00063,2026-03-04,Norte,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.05,61750.0,43539.58,43539.58,18210.42,Transferencia
+V00625,2026-07-13,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.1,1242000.0,481581.81,963163.62,278836.38,Efectivo
+V01224,2026-03-06,Centro,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,895323.98,895323.98,254676.02,PSE
+V00675,2026-05-28,Centro,Camila Torres,Computadores,PC Escritorio,1.0,2450000,0.05,2327500.0,1973097.55,1973097.55,354402.45, efectivo
+V01247,2026-07-08,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,515110.24,515110.24,174889.76,PSE
+V00045,2026-08-09,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,3.0,320000,0.05,912000.0,233761.61,701284.83,210715.17,Tarjeta crédito
+V00994,2026-09-22,Sur,Camila Torres,Impresoras,Impresora láser,3.0,1150000,0.03,3346500.0,931923.32,2795769.96,550730.04,Efectivo
+V01365,2026-04-23,Norte,Julián Pérez,Redes,Router WiFi,3.0,230000,0.0,690000.0,184649.76,553949.28,136050.72,Transferencia
+V01192,2026-03-29,Norte,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2317777.41,2317777.41,532222.59,Efectivo
+V00591,2026-08-23,Sur,Julián Pérez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,934084.91,1868169.82,431830.18,PSE
+V01292,2026-07-18,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.1,43200.0,37192.08,37192.08,6007.92,PSE
+V00029,2026-02-08,Norte,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,620019.81,620019.81,159980.19,Efectivo
+V00940,2026-06-15,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,46395.46,46395.46,18604.54,Tarjeta débito
+V00274,2026-09-24,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,208930.38,417860.76,222139.24,Tarjeta débito
+V01340,2026-12-18,Sur,Camila Torres,Almacenamiento,Memoria USB 64GB,4.0,48000,0.0,192000.0,31420.41,125681.64,66318.36,Transferencia
+V00120,2026-12-21,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,536415.55,536415.55,243584.45,Efectivo
+V00595,2026-04-08,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,741489.03,741489.03,140510.97,Tarjeta débito
+V01019,2026-03-26,Sur,Laura Gómez,Redes,Switch 8 puertos,2.0,185000,0.1,333000.0,117975.61,235951.22,97048.78,PSE
+V00862,2026-01-15,Centro,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,584186.59,584186.59,117813.41,Transferencia
+V00644,2026-08-21,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,713754.77,713754.77,266245.23,PSE
+V00108,2026-03-01,Norte,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,214553.53,214553.53,105446.47,Efectivo
+V00624,2026-07-30,Sur,Julián Pérez,Accesorios,Mouse óptico,2.0,45000,0.05,85500.0,31262.79,62525.58,22974.42,Transferencia
+V00007,2026-02-10,Centro,Laura Gómez,Redes,Router WiFi,1.0,230000,0.0,230000.0,178161.14,178161.14,51838.86,Transferencia
+V01260,2026-04-25,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.03,46560.0,31121.62,31121.62,15438.38,Transferencia
+V01127,2026-08-01,Sur,Camila Torres,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,90521.82,181043.64,68956.36,Efectivo
+V00204,2026-01-23,Sur,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,795400.0,325813.18,651626.36,143773.64,Tarjeta crédito
+V00147,2026-05-02,Sur,Camila Torres,Redes,Router WiFi,1.0,230000,0.0,230000.0,178939.29,178939.29,51060.71,Efectivo
+V00597,2026-09-10,Sur,Laura Gómez,Computadores,Portátil Lenovo,4.0,2850000,0.1,10260000.0,2311794.42,9247177.68,1012822.32,PSE
+V00406,2026-02-17,Norte,Laura Gómez,Computadores,Portátil Lenovo,dos,2850000,0.03,8293500.0,2228300.24,6684900.72,1608599.28,Efectivo
+V01296,2026-07-06,Norte,Julián Pérez,Impresoras,Impresora multifuncional,dos,780000,0.05,2964000.0,559768.4,2239073.6,724926.4,Transferencia
+V00537,2026-03-02,Sur,Laura Gómez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,129111.57,129111.57,55888.43,PSE
+V00457,2026-04-20,Centro,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,605253.5,605253.5,135746.5,Tarjeta débito
+V00997,2026-06-01,Norte,Julián Pérez,Computadores,PC Escritorio,5.0,2450000,0.1,11025000.0,1948148.53,9740742.65,1284257.35,PSE
+V00130,2026-09-12,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,328870.59,657741.18,162258.82,PSE
+V01284,2026-11-02,Centro,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,620402.56,620402.56,359597.44,Tarjeta débito
+V00352,2026-12-01,Centro,Camila Torres,Redes,Switch 8 puertos,1.0,185000,0.03,179450.0,118489.41,118489.41,60960.59,Efectivo
+V01398,2026-03-13,Sur,Camila Torres,Computadores,PC Escritorio,,2450000,0.03,2376500.0,1562330.2,1562330.2,814169.8,Tarjeta débito
+V00581,2026-03-16,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,4.0,980000,0.0,3920000.0,765256.39,3061025.56,858974.44,Transferencia
+V00254,2026-06-02,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,458831.65,458831.65,231168.35,Tarjeta débito
+V00064,2026-08-15,Sur,Santiago Díaz,Redes,Adaptador de red,5.0,65000,0.05,308750.0,44424.87,222124.35,86625.65,PSE
+V01274,2026-12-26,Centro,Santiago Díaz,Impresoras,Impresora multifuncional,2.0,780000,0.03,1513200.0,541582.74,1083165.48,430034.52,PSE
+V00432,2026-05-02,Centro,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.1,58500.0,43959.8,43959.8,14540.2,Transferencia
+V01297,2026-11-16,Norte,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,296223.3,296223.3,113776.7,Efectivo
+V00535,2026-01-20,Centro,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.03,63050.0,49619.29,49619.29,13430.71,Efectivo
+V01195,2026-04-07,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,460519.85,921039.7,458960.3,Tarjeta débito
+V00159,2026-05-23,Sur,Andrés Ruiz,Computadores,Portátil HP,3.0,$ 3.100.000,0.0,9300000.0,1993228.89,5979686.67,3320313.33,Transferencia
+V00215,2026-11-08,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,42156.13,42156.13,22843.87,Efectivo
+V01100,2026-08-17,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,801852.68,801852.68,178147.32,PSE
+V01082,2026-07-15,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,785914.7,785914.7,329585.3,Transferencia
+V00145,2026-04-21,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,3.0,690000,0.05,1966500.0,456387.72,1369163.16,597336.84,Tarjeta débito
+V00918,2026-03-03,Sur,Santiago Díaz,Redes,Router WiFi,1.0,230000,0.05,218500.0,176386.1,176386.1,42113.9,PSE
+V00077,2026-02-25,Sur,Laura Gómez,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,560931.47,1121862.94,258137.06,Tarjeta crédito
+V01259,2026-03-05,Centro,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,514393.05,514393.05,175606.95,Efectivo
+V00687,2026-03-12,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,2.0,690000,0.1,1242000.0,538214.5,1076429.0,165571.0,PSE
+V00939,2026-08-19,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,460297.02,460297.02,229702.98,PSE
+V01198,2026-05-18,Sur,Santiago Díaz,Redes,Router WiFi,1.0,230000,0.0,230000.0,171560.14,171560.14,$ 58.440,Tarjeta débito
+V00373,2026-12-20,Centro,Santiago Díaz,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,318075.51,636151.02,183848.98,Tarjeta crédito
+V00223,2026-05-02,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,249092.2,249092.2,70907.8,Tarjeta crédito
+V01099,2026-11-06,Sur,Camila Torres,Accesorios,Webcam HD,3.0,165000,0.1,445500.0,117967.74,353903.22,91596.78,PSE
+V00799,2026-01-19,Sur,Andrés Ruiz,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,627871.27,1255742.54,304257.46,Transferencia
+V00696,2026-07-14,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,578437.07,578437.07,201562.93,Transferencia
+V01169,2026-10-23,Sur,Laura Gómez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,38919.06,38919.06,9080.94,Tarjeta crédito
+V00991,2026-03-12,Centro,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,535798.77,535798.77,244201.23,Transferencia
+V00561,2026-05-24,Centro,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,708450.09,708450.09,271549.91,Tarjeta débito
+V00785,2026-06-15,Norte,Andrés Ruiz,Accesorios,Webcam HD,2.0,165000,0.1,297000.0,127706.06,255412.12,41587.88,Efectivo
+V01065,2026-06-19,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,725153.41,1450306.82,450893.18,Tarjeta crédito
+V01342,2026-11-15,Centro,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,900655.21,1801310.42,498689.58,Transferencia
+V00857,2026-09-26,Norte,Laura Gómez,Computadores,Portátil Lenovo,1.0,2850000,0.03,$ 2.764.500,2330377.98,2330377.98,434122.02,PSE
+V00339,2026-03-31,Sur,Andrés Ruiz,Redes,Router WiFi,4.0,230000,0.1,828000.0,153820.0,615280.0,212720.0,Tarjeta crédito
+V00003,2026-04-23,Norte,Natalia Rojas,Almacenamiento,Disco SSD 1TB,2.0,320000,0.1,576000.0,233276.25,466552.5,109447.5,Tarjeta crédito
+V01075,2026-06-17,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,3.0,320000,0.0,$ 960.000,248933.62,746800.86,213199.14,Tarjeta crédito
+V00531,2026-01-13,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,596540.19,596540.19,144459.81,PSE
+V00860,2026-08-26,Centro,Laura Gómez,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2228342.3,6685026.9,2614973.1,Efectivo
+V00117,2026-07-30,Centro,,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,545929.79,1091859.58,288140.42,Transferencia
+V01170,2026-06-13,Norte,Santiago Díaz,Computadores,PC Escritorio,,2450000,0.03,2376500.0,1999126.25,1999126.25,377373.75,Tarjeta débito
+V00670,2026-10-20,Centro,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,685082.49,1370164.98,531035.02,PSE
+V01412,2026-08-28,Sur,Julián Pérez,Impresoras,Impresora multifuncional,3.0,780000,0.0,2340000.0,633796.26,1901388.78,438611.22,Tarjeta crédito
+V00520,2026-12-23,Norte,Santiago Díaz,Redes,Adaptador de red,2.0,65000,0.0,130000.0,46941.99,93883.98,36116.02,Efectivo
+V00391,2026-05-30,Sur,Camila Torres,Accesorios,Teclado inalámbrico,2.0,95000,0.0,190000.0,65909.47,131818.94,58181.06,PSE
+V01418,2026-09-13,Sur,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1844977.88,1844977.88,605022.12,Tarjeta crédito
+V01315,2026-07-31,Norte,Camila Torres,Accesorios,Teclado inalámbrico,2.0,95000,0.1,171000.0,77881.92,155763.84,15236.16,Tarjeta crédito
+V01124,2026-03-05,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,5.0,410000,0.0,2050000.0,255939.5,1279697.5,770302.5,Transferencia
+V00420,2026-03-22,Sur,Julián Pérez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,207132.91,207132.91,112867.09,Transferencia
+V00234,2026-06-13,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,532362.87,532362.87,247637.13,Transferencia
+V00309,2026-10-17,Centro,Natalia Rojas,Computadores,Portátil HP,3.0,3100000,0.1,8370000.0,2408313.31,7224939.93,1145060.07,Efectivo
+V01013,2026-06-06,Norte,Camila Torres,Almacenamiento,Memoria USB 64GB,dos,48000,0.0,48000.0,30890.33,30890.33,17109.67,Tarjeta crédito
+V00202,2026-08-08,Centro,Natalia Rojas,Redes,Adaptador de red,2.0,65000,0.1,117000.0,42166.5,84333.0,32667.0,Tarjeta crédito
+V01429,2026-09-14,Norte,Julián Pérez,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1975586.43,3951172.86,703827.14,PSE
+V00154,2026-08-21,Norte,Julián Pérez,Impresoras,Impresora láser,3.0,1150000,0.03,3346500.0,790954.27,2372862.81,973637.19,Efectivo
+V01071,2026-05-15,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,209668.96,209668.96,110331.04,Tarjeta débito
+V00286,2026-05-02,Norte,Andrés Ruiz,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,768002.97,1536005.94,227994.06,PSE
+V00516,2026-12-12,Sur,Natalia Rojas,Accesorios,Webcam HD,2.0,165000,0.1,297000.0,125734.08,251468.16,45531.84,Tarjeta crédito
+V00618,2026-12-06,Norte,Camila Torres,Redes,Router WiFi,1.0,230000,0.0,230000.0,143914.28,143914.28,86085.72,Transferencia
+V00129,2026-12-04,Norte,Camila Torres,Accesorios,Diadema USB,5.0,125000,0.0,625000.0,78048.49,390242.45,234757.55,Efectivo
+V00293,2026-06-20,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,293510.32,587020.64,232979.36,Tarjeta débito
+V01138,2026-07-11,Norte,Julián Pérez,Impresoras,Impresora láser,4.0,1150000,0.03,4462000.0,936213.31,3744853.24,717146.76,Tarjeta crédito
+V00580,2026-11-11,Sur,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2223486.63,2223486.63,626513.37,Efectivo
+V00390,2026-02-05,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,559462.96,1678388.88,391611.12,Tarjeta crédito
+V00641,2026-01-21,Norte,Santiago Díaz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,123975.76,123975.76,61024.24,Transferencia
+V00533,2026-11-17,Centro,Andrés Ruiz, accesorios ,Portátil Lenovo,4.0,2850000,0.05,10830000.0,2070927.32,8283709.28,2546290.72,
+V00041,2026-03-21,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,753113.67,753113.67,226886.33,PSE
+V00330,2026-11-03,Norte,Natalia Rojas,Accesorios,Mouse óptico,2.0,45000,0.03,87300.0,28565.69,57131.38,30168.62,Transferencia
+V00153,2026-12-02,Sur,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,263581.95,263581.95,105418.05,Tarjeta débito
+V00288,2026-12-10,Norte,Natalia Rojas,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,38799.23,38799.23,9200.77,Tarjeta crédito
+V00357,2026-03-09,Centro,Andrés Ruiz,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2356884.45,7070653.35,2229346.65,Tarjeta crédito
+V00569,2026-09-01,Sur,Natalia Rojas,Redes,Switch 8 puertos,3.0,185000,0.05,527250.0,118263.05,354789.15,172460.85,Efectivo
+V01319,2026-10-06,Centro,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.1,43200.0,36976.58,36976.58,6223.42,Transferencia
+V01191,2026-02-14,Sur,Camila Torres,Computadores,Portátil Lenovo,1.0,$ 2.850.000,0.0,2850000.0,2139005.09,2139005.09,710994.91,Efectivo
+V00178,2026-07-08,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,200806.86,200806.86,109593.14,Efectivo
+V00192,2026-04-10,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,552548.46,552548.46,116751.54,PSE
+V01173,2026-06-13,Norte,,Redes,Adaptador de red,3.0,65000,0.1,175500.0,40746.47,122239.41,53260.59,Efectivo
+V00124,2026-04-03,Centro,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,571884.78,571884.78,184715.22,Efectivo
+V01034,2026-03-24,Sur,Natalia Rojas,Redes,Router WiFi,2.0,230000,0.05,437000.0,155540.32,311080.64,125919.36,PSE
+V00125,2026-10-26,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,34537.61,69075.22,26924.78,Transferencia
+V00646,2026-09-12,Sur,Andrés Ruiz,Redes,Adaptador de red,3.0,65000,0.0,195000.0,47112.91,141338.73,53661.27,PSE
+V01236,2026-05-22,Centro,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.0,65000.0,43397.28,43397.28,21602.72,Transferencia
+V00992,2026-09-16,Centro,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,536845.93,$ 536.846,219754.07,Tarjeta crédito
+V00334,2026-10-13,Sur,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.05,2707500.0,2192706.23,2192706.23,514793.77,PSE
+V00483,2026-11-15,Sur,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.1,297000.0,119470.2,238940.4,58059.6,Tarjeta débito
+V00496,2026-10-23,Sur,Natalia Rojas,Computadores,PC Escritorio,3.0,2450000,0.05,6982500.0,1895089.07,5685267.21,1297232.79,Tarjeta débito
+V00308,2026-11-23,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,$ 3.100.000,0.05,2945000.0,2217123.16,2217123.16,727876.84,Tarjeta débito
+V01017,2026-12-08,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,532911.67,532911.67,136388.33,Tarjeta crédito
+V01400,2026-09-23,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,765866.28,1531732.56,369467.44,Efectivo
+V01426,2026-07-12,Centro,Natalia Rojas,Almacenamiento,Disco SSD 1TB,3.0,320000,0.03,931200.0,225760.75,677282.25,253917.75,Efectivo
+V01038,2026-01-03,Centro,Santiago Díaz,Redes,Router WiFi,2.0,230000,0.0,460000.0,170604.19,341208.38,118791.62,Tarjeta débito
+V00737,2026-03-18,Centro,Camila Torres,Accesorios,Diadema USB,2.0,125000,0.1,225000.0,80441.27,160882.54,64117.46,Efectivo
+V00826,2026-12-09,Norte,Andrés Ruiz,Accesorios,Mouse óptico,2.0,45000,0.0,90000.0,28043.37,56086.74,33913.26,Transferencia
+V00612,2026-06-25,Centro,Camila Torres,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,731195.74,2193587.22,1256412.78,Tarjeta crédito
+V00526,2026-12-05,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,728259.3,1456518.6,307481.4,PSE
+V01287,2026-03-08,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,596807.35,596807.35,159792.65,Efectivo
+V00598,2026-10-22,Norte,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2227251.03,2227251.03,872748.97,Tarjeta débito
+V00676,2026-10-03,Centro,Andrés Ruiz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,109197.31,109197.31,55802.69,PSE
+V00619,2026-12-24,Sur,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,935994.72,935994.72,214005.28,PSE
+V00837,09/02/2026,Centro,Andrés Ruiz,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2516119.03,7548357.09,1751642.91,Tarjeta crédito
+V00473,2026-03-28,Sur,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,$ 62.878,62878.26,32121.74,Transferencia
+V00819,2026-03-29,Norte,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2206318.93,2206318.93,800681.07,Tarjeta crédito
+V00570,2026-03-08,Sur,Natalia Rojas,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,293743.76,587487.52,232512.48,Efectivo
+V01289,2026-02-10,Sur,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,590050.34,590050.34,189949.66,Tarjeta débito
+V00822,2026-05-07,Norte,Julián Pérez,Accesorios,Teclado inalámbrico,2.0,95000,0.1,171000.0,75479.37,150958.74,20041.26,PSE
+V00718,2026-12-28,Norte,Julián Pérez,Computadores,Portátil HP,2.0,3100000,0.05,5890000.0,2501012.84,5002025.68,887974.32,PSE
+V00677,2026-03-14,Sur,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.05,45600.0,36767.27,36767.27,8832.73,Efectivo
+V00258,2026-05-03,Centro,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,96022.27,96022.27,22727.73,PSE
+V00607,2026-01-31,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,310824.54,310824.54,99175.46,Transferencia
+V00697,2026-12-27,Centro,Natalia Rojas,Almacenamiento,Disco externo 2TB,2.0,410000,0.05,779000.0,297268.9,594537.8,184462.2,Efectivo
+V00563,2026-07-30,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.05,1092500.0,750086.64,750086.64,342413.36,Efectivo
+V00690,2026-11-23,Sur,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,927766.76,927766.76,107233.24,Tarjeta débito
+V00263,2026-05-29,Centro,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,934290.22,934290.22,100709.78,Tarjeta crédito
+V00712,2026-12-08,Sur,Natalia Rojas,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1937376.35,1937376.35,512623.65,Tarjeta crédito
+V01359,2026-03-06,Norte,Andrés Ruiz,Accesorios,Mouse óptico,4.0,45000,0.05,171000.0,32046.24,128184.96,42815.04,PSE
+V01318,2026-02-23,Centro,Santiago Díaz,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,151528.44,303056.88,66943.12,Efectivo
+V00444,2026-01-07,Sur,Natalia Rojas,Impresoras,Impresora láser,3.0,1150000,0.05,3277500.0,818376.15,2455128.45,822371.55,PSE
+V00081,2026-08-24,Sur,Andrés Ruiz,Computadores,Portátil HP,4.0,3100000,0.1,11160000.0,2474776.51,9899106.04,1260893.96,Transferencia
+V01206,2026-05-17,Centro,Santiago Díaz,Redes,Router WiFi,2.0,230000,0.0,460000.0,160024.83,320049.66,139950.34,Tarjeta crédito
+V00016,2026-11-25,Norte,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.05,61750.0,50061.41,50061.41,11688.59,Tarjeta crédito
+V01235,2026-03-08,Norte,Camila Torres,Computadores,PC Escritorio,1.0,2450000,0.05,2327500.0,1896527.19,1896527.19,430972.81,Tarjeta crédito
+V00936,2026-08-21,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,487851.91,487851.91,167648.09,Efectivo
+V00962,2026-09-11,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,2.0,780000,0.1,1404000.0,507790.87,1015581.74,388418.26,PSE
+V00866,2026-02-09,Sur,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,834810.84,834810.84,315189.16,Tarjeta débito
+V00066,2026-05-27,Centro,Camila Torres,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,33982.78,67965.56,28034.44,Tarjeta crédito
+V01032,2026-01-01,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,4.0,980000,0.05,$ 3.724.000,696141.43,2784565.72,939434.28,Tarjeta crédito
+V00343,2026-09-28,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,776676.76,776676.76,105323.24,PSE
+V00669,2026-09-14,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,496872.32,496872.32,283127.68,Tarjeta débito
+V01381,2026-01-07,Norte,Camila Torres,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,33257.18,66514.36,$ 29.486,Tarjeta crédito
+V00059,2026-11-21,Sur,Camila Torres,Redes,Router WiFi,2.0,230000,0.0,460000.0,166310.79,332621.58,127378.42,Efectivo
+V01096,2026-04-30,Norte,,Monitores,Monitor 24 pulgadas,3.0,690000,0.03,2007900.0,466966.83,1400900.49,606999.51,PSE
+V00089,2026-06-11,Centro,Santiago Díaz,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,95532.11,95532.11,29467.89,PSE
+V00054,2026-07-06,Norte,Laura Gómez,Redes,Adaptador de red,4.0,65000,0.1,234000.0,49018.17,196072.68,37927.32,Tarjeta crédito
+V00026,2026-04-08,Centro,Laura Gómez,,Memoria USB 64GB,1.0,48000,0.03,46560.0,37511.97,37511.97,9048.03,Transferencia
+V00255,2026-05-21,NORTE,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.03,63050.0,44834.44,44834.44,18215.56,PSE
+V00437,2026-05-18,Sur,Laura Gómez,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2062270.21,2062270.21,1037729.79,Tarjeta débito
+V01061,2026-06-09,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,436147.78,436147.78,253852.22,PSE
+V00809,,Sur,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,220662.63,441325.26,198674.74,Tarjeta débito
+V00018,2026-04-12,Centro,Camila Torres,Computadores,PC Escritorio,1.0,2450000,0.1,2205000.0,1767754.81,1767754.81,437245.19,Tarjeta débito
+V00510,2026-04-01,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,3.0,48000,0.03,139680.0,38633.96,115901.88,23778.12,Tarjeta débito
+V01015,2026-10-08,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,3.0,690000,0.03,2007900.0,428087.83,1284263.49,723636.51,Efectivo
+V00881,2026-07-01,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,643046.31,1286092.62,673907.38,TRANSFERENCIA 
+V01368,2026-06-30,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,711653.54,711653.54,170346.46,PSE
+V00645,2026-11-14,Centro,Camila Torres,Impresoras,Impresora multifuncional,3.0,780000,0.05,2223000.0,$ 617.265,1851796.11,371203.89,Efectivo
+V00377,2026-07-23,Sur,Camila Torres,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2292870.19,2292870.19,557129.81,PSE
+V00917,2026-12-10,Sur,Laura Gómez,Accesorios,Diadema USB,3.0,125000,0.03,363750.0,99919.33,299757.99,63992.01,Transferencia
+V00097,2026-04-17,Sur,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,2.0,320000,0.1,576000.0,204750.95,409501.9,166498.1,Tarjeta crédito
+V00387,2026-08-30,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,461548.1,461548.1,228451.9,Tarjeta débito
+V01404,2026-11-16,Sur,Andrés Ruiz,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,97640.42,195280.84,54719.16,Efectivo
+V00401,2026-12-18,Norte,Santiago Díaz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,105283.89,105283.89,59716.11,PSE
+V01036,2026-06-25,Sur,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,621493.33,$ 1.242.987,317013.34,Transferencia
+V00560,2026-09-04,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,703024.87,703024.87,276975.13,PSE
+V01360,2026-10-23,Norte,Santiago Díaz,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,834345.45,1668690.9,516309.1,Transferencia
+V00983,2026-02-14,Sur,Julián Pérez,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,591348.82,1182697.64,377302.36,Tarjeta débito
+V00250,2026-03-19,Norte,Santiago Díaz,Redes,Router WiFi,1.0,230000,0.03,223100.0,157029.85,157029.85,66070.15,Tarjeta débito
+V01245,2026-10-01,Centro,Camila Torres,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,83098.24,166196.48,83803.52,Efectivo
+V00708,2026-01-02,Sur,Camila Torres,Redes,Router WiFi,1.0,230000,0.0,230000.0,186779.96,186779.96,43220.04,Efectivo
+V01006,2026-02-23,Norte,Natalia Rojas,Accesorios,Mouse óptico,2.0,45000,0.05,85500.0,34537.61,69075.22,16424.78,PSE
+V00295,2026-10-01,Sur,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,542983.23,1085966.46,474033.54,Tarjeta crédito
+V00072,2026-08-25,Centro,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,$ 410.000,0.1,369000.0,289346.25,289346.25,79653.75,Tarjeta crédito
+V00224,2026-02-14,Centro,,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,264841.24,264841.24,124658.76,Transferencia
+V00155,2026-03-20,Sur,Julián Pérez,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,114651.93,114651.93,50348.07,Efectivo
+V00821,2026-04-21,Sur,Julián Pérez,Computadores,Portátil HP,3.0,3100000,0.03,9021000.0,2456563.41,7369690.23,1651309.77,Transferencia
+V01323,2026-01-14,Centro,Camila Torres,Redes,Router WiFi,1.0,230000,0.03,223100.0,144103.03,144103.03,78996.97,PSE
+V01051,2026-11-17,Sur,Laura Gómez,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1944159.34,1944159.34,905840.66,Efectivo
+V00968,2026-05-16,Norte,Andrés Ruiz,Redes,Switch 8 puertos,2.0,185000,0.03,$ 358.900,137780.98,275561.96,83338.04,Tarjeta débito
+V01044,2026-04-10,Sur,Santiago Díaz,Computadores,Portátil HP,2.0,3100000,0.03,6014000.0,2027695.8,4055391.6,1958608.4,PSE
+V00886,2026-03-15,Norte,Julián Pérez,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,732551.36,732551.36,302448.64,PSE
+V00620,2026-08-11,Sur,Santiago Díaz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,38182.02,76364.04,10035.96,PSE
+V01042,2026-04-24,Centro,Julián Pérez,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,93130.91,93130.91,25619.09,Tarjeta crédito
+V01080,2026-02-13,Centro,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,771541.73,1543083.46,756916.54,Tarjeta crédito
+V00168,2026-08-09,Centro,Andrés Ruiz,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,89934.63,89934.63,35065.37,Transferencia
+V00948,2026-08-29,NORTE,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1871390.55,1871390.55,978609.45,Transferencia
+V01005,2026-11-01,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,3.0,410000,0.1,1107000.0,308772.68,926318.04,180681.96,Tarjeta crédito
+V00448,2026-01-26,Sur,Julián Pérez,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2350118.53,7050355.59,2249644.41,Tarjeta crédito
+V00024,2026-04-28,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,238790.59,238790.59,49209.41,Tarjeta crédito
+V00566,2026-03-29,Centro,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.03,2764500.0,2261362.37,2261362.37,503137.63,PSE
+V00200,2026-03-04,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,32041.35,32041.35,15958.65,Transferencia
+V00769,2026-03-28,Sur,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.1,58500.0,46451.09,46451.09,12048.91,Tarjeta crédito
+V00246,2026-10-16,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.05,45600.0,34870.46,34870.46,10729.54,Efectivo
+V00366,2026-10-31,Centro,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.03,223100.0,146185.18,146185.18,76914.82,Transferencia
+V00839,2026-11-27,Centro,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,552842.17,552842.17,203757.83,Tarjeta débito
+V00397,2026-02-08,Sur,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,250877.63,250877.63,37122.37,Efectivo
+V00144,2026-06-20,Centro,Andrés Ruiz,Redes,Adaptador de red,2.0,65000,0.0,130000.0,40957.52,81915.04,48084.96,PSE
+V00384,2026-01-16,Norte,Julián Pérez,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,143242.92,286485.84,83514.16,Tarjeta crédito
+V01447,2026-02-13,Centro,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,543531.56,543531.56,197468.44,PSE
+V01438,2026-05-02,Centro,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.03,121250.0,100451.71,100451.71,20798.29,PSE
+V00966,2026-01-09,Centro,Santiago Díaz,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,96716.17,96716.17,28283.83,Transferencia
+V00897,2026-10-15,Centro,Natalia Rojas,Redes,Adaptador de red,2.0,65000,0.05,123500.0,46407.64,92815.28,30684.72,Efectivo
+V00777,2026-06-11,Sur,Santiago Díaz,Computadores,Portátil HP,4.0,3100000,0.03,12028000.0,2158842.54,8635370.16,3392629.84,Efectivo
+V00226,2026-03-07,Sur,Santiago Díaz,Redes,Router WiFi,1.0,230000,0.1,207000.0,166398.56,166398.56,40601.44,PSE
+V00626,2026-12-17,Norte,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,609581.69,609581.69,131418.31,PSE
+V00588,fecha pendiente,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,31932.44,31932.44,16067.56,PSE
+V00272,2026-05-07,Sur,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.1,2070000.0,902888.81,1805777.62,264222.38,Efectivo
+V00390,2026-02-05,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,559462.96,1678388.88,391611.12,Tarjeta crédito
+V00989,2026-01-22,Sur,Laura Gómez,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,321736.04,643472.08,176527.92,Tarjeta débito
+V01009,2026-11-22,Norte,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,302112.91,604225.82,215774.18,Transferencia
+V00686,2026-06-18,Norte,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,553343.48,553343.48,136656.52,Tarjeta débito
+V01058,2026-06-23,Sur,Santiago Díaz,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,855423.03,1710846.06,474153.94,Efectivo
+V00674,2026-07-11,Centro,Santiago Díaz,Impresoras,Impresora multifuncional,4.0,780000,0.0,3120000.0,$ 514.751,2059003.56,1060996.44,Efectivo
+V00836,2026-02-03,Centro,Julián Pérez,Accesorios,Webcam HD,2.0,165000,0.1,297000.0,133497.06,266994.12,30005.88,Efectivo
+V00249,2026-12-15,Centro,Laura Gómez,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,$ 795.400,266317.61,532635.22,262764.78,PSE
+V01074,2026-11-22,Centro,Laura Gómez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,35515.67,71031.34,24968.66,PSE
+V00788,2026-08-15,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,628424.94,628424.94,253575.06,Efectivo
+V00306,2026-02-10,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,3.0,980000,0.0,2940000.0,763407.52,2290222.56,649777.44,Transferencia
+V01097,2026-06-17,Norte,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.05,2945000.0,1928849.2,1928849.2,1016150.8,Tarjeta débito
+V00800,2026-12-26,Sur,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.05,218500.0,144706.88,144706.88,73793.12,Efectivo
+V00302,2026-09-16,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,429061.52,429061.52,260938.48,Efectivo
+V01132,2026-10-23,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,667007.74,667007.74,312992.26,Tarjeta débito
+V00214,2026-11-23,Norte,Camila Torres,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,730259.47,1460518.94,839481.06,PSE
+V00542,2026-02-13,sur ,Andrés Ruiz,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1787287.47,3574574.94,1080425.06,Tarjeta crédito
+V01334,2026-08-19,Centro,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,731776.15,731776.15,248223.85,Tarjeta crédito
+V00363,2026-01-01,Norte,Andrés Ruiz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,131027.58,131027.58,53972.42,Tarjeta débito
+V00806,2026-04-02,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,428676.24,1286028.72,783971.28,PSE
+V01105,2026-09-10,Norte,Natalia Rojas,Accesorios,Teclado inalámbrico,2.0,95000,0.1,171000.0,76042.46,152084.92,18915.08,Efectivo
+V00102,2026-08-13,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.05,1862000.0,788153.74,1576307.48,285692.52,Tarjeta crédito
+V00021,2026-03-26,Norte,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,258998.32,258998.32,51401.68,PSE
+V00023,2026-01-11,Sur,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,727725.96,727725.96,422274.04,Tarjeta débito
+V01196,2026-11-15,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,445531.91,891063.82,488936.18,PSE
+V00694,2026-01-08,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,533306.36,533306.36,135993.64,Tarjeta débito
+V00237,2026-09-21,Norte,Julián Pérez,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,89956.64,$ 89.957,35043.36,Tarjeta crédito
+V00781,2026-06-29,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,$ 3.100.000,0.0,3100000.0,2347009.72,2347009.72,752990.28,
+V01317,2026-12-04,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,467133.86,467133.86,202166.14,Transferencia
+V00172,2026-10-29,Norte,Natalia Rojas,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,123702.71,123702.71,61297.29,Efectivo
+V00402,2026-05-08,Norte,Julián Pérez,Computadores,Portátil Lenovo,3.0,2850000,0.0,8550000.0,1851544.56,5554633.68,2995366.32,PSE
+V01390,2026-12-05,Centro,Laura Gómez,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2012284.01,2012284.01,837715.99,Tarjeta crédito
+V01027,2026-03-03,Centro,Andrés Ruiz,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,30221.41,30221.41,14778.59,Tarjeta débito
+V00479,2026-03-09,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,750125.09,750125.09,229874.91,Efectivo
+V00725,2026-01-19,Sur,Andrés Ruiz,Accesorios,Diadema USB,4.0,125000,0.03,485000.0,100404.08,401616.32,83383.68,Transferencia
+V01396,2026-09-27,Norte,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,204546.71,204546.71,105853.29,Tarjeta crédito
+V00681,2026-10-15,Sur,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,260274.65,260274.65,43725.35,Efectivo
+V00908,2026-11-30,Norte,Natalia Rojas,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,37398.26,37398.26,10601.74,Tarjeta crédito
+V00972,2026-01-09,Sur,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,62525.24,62525.24,32474.76,tarjeta crédito
+V00787,2026-04-02,Sur,Julián Pérez,Computadores,Portátil HP,4.0,3100000,0.0,12400000.0,2300387.17,9201548.68,3198451.32,Efectivo
+V00704,2026-03-05,Centro,Laura Gómez,Redes,Adaptador de red,3.0,65000,0.0,195000.0,49638.87,148916.61,46083.39,Transferencia
+V00368,2026-02-22,Norte,Camila Torres,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,2226395.4,2226395.4,338604.6,Tarjeta crédito
+V01091,2026-07-26,Sur,Natalia Rojas,Redes,Switch 8 puertos,1.0,185000,0.03,179450.0,130451.62,130451.62,48998.38,Tarjeta crédito
+V00548,2026-11-25,Norte,Camila Torres,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2363563.46,2363563.46,736436.54,Tarjeta crédito
+V00300,2026-04-05,Sur,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,714723.08,714723.08,167276.92,Efectivo
+V00049,2026-08-24,Norte,Camila Torres,Impresoras,Impresora multifuncional,3.0,780000,0.0,2340000.0,514733.36,1544200.08,795799.92,Tarjeta débito
+V01011,2026-08-22,Norte,Laura Gómez,Redes,Adaptador de red,3.0,65000,0.0,195000.0,49328.12,147984.36,47015.64,Tarjeta débito
+V00260,2026-09-01,Norte,Santiago Díaz,Computadores,PC Escritorio,4.0,2450000,0.0,9800000.0,1718384.65,6873538.6,2926461.4,Tarjeta débito
+V00148,2026-02-28,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,690108.27,690108.27,191891.73,TRANSFERENCIA 
+V00135,2026-12-12,Norte,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,617781.93,617781.93,162218.07,Tarjeta crédito
+V01212,2026-08-06,Sur,Natalia Rojas,Impresoras,Impresora multifuncional,2.0,780000,0.1,1404000.0,484737.28,969474.56,434525.44,Tarjeta crédito
+V01304,2026-07-05,Norte,Julián Pérez,Accesorios,Teclado inalámbrico,5.0,95000,0.03,460750.0,60085.6,300428.0,160322.0,Tarjeta débito
+V01283,2026-07-05,Sur,Camila Torres,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,105745.2,105745.2,59254.8,Efectivo
+V00379,2026-03-21,Sur,Camila Torres, accesorios ,Portátil HP,1.0,3100000,0.0,3100000.0,2526074.3,2526074.3,573925.7,Transferencia
+V00954,2026-08-21,Sur,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,518816.43,518816.43,102183.57,PSE
+V00875,2026-09-20,Sur,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,607316.61,607316.61,172683.39,Transferencia
+V00194,2026-10-11,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,778926.92,778926.92,171673.08,PSE
+V00481,2026-12-01,Centro,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,308481.53,308481.53,101518.47,Efectivo
+V00810,2026-10-04,Sur,Andrés Ruiz,Computadores,PC Escritorio,4.0,2450000,0.05,9310000.0,1696331.64,6785326.56,2524673.44,Transferencia
+V00031,2026-01-02,Norte,Camila Torres,Impresoras,Impresora multifuncional,3.0,780000,0.0,2340000.0,509283.39,1527850.17,812149.83,Transferencia
+V00004,2026-04-21,Norte,Laura Gómez,Computadores,Portátil Lenovo,2.0,2850000,0.0,5700000.0,1925386.66,3850773.32,1849226.68,Efectivo
+V00137,2026-04-30,Norte,Laura Gómez,Almacenamiento,Memoria USB 64GB,3.0,48000,0.0,144000.0,30800.12,92400.36,51599.64,PSE
+V00841,2026-12-07,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,34427.02,68854.04,27145.96,PSE
+V01216,2026-06-06,Sur,Natalia Rojas,Computadores,PC Escritorio,2.0,2450000,0.03,4753000.0,1625556.97,3251113.94,1501886.06,Efectivo
+V00393,2026-06-27,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,4.0,690000,0.0,2760000.0,459953.69,1839814.76,920185.24,Efectivo
+V00116,2026-10-06,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,672758.23,672758.23,307241.77,Tarjeta crédito
+V01299,2026-02-23,Norte,Julián Pérez,Redes,Router WiFi,2.0,230000,0.05,437000.0,142965.38,285930.76,151069.24,Tarjeta débito
+V01349,2026-06-13,Centro,Andrés Ruiz,Redes,Switch 8 puertos,2.0,185000,0.03,358900.0,126457.98,252915.96,105984.04,Efectivo
+V01338,2026-03-06,Norte,Camila Torres,,Mouse óptico,1.0,45000,0.1,40500.0,34124.42,34124.42,6375.58,Transferencia
+V00078,2026-04-12,Centro,Natalia Rojas,Almacenamiento,Disco externo 2TB,3.0,410000,0.03,1193100.0,286725.66,860176.98,332923.02,Tarjeta débito
+V00279,2026-08-04,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.1,1242000.0,516931.55,1033863.1,208136.9,Transferencia
+V00922,2026-05-07,Norte,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.03,92150.0,67922.23,67922.23,24227.77,Tarjeta crédito
+V00702,2026-07-21,Norte,Camila Torres,Computadores,Portátil Lenovo,2.0,2850000,0.1,5130000.0,2078452.05,4156904.1,973095.9,Transferencia
+V01130,2026-03-06,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,557281.88,1114563.76,265436.24,PSE
+V01311,2026-12-12,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,3.0,980000,0.0,2940000.0,762835.3,2288505.9,651494.1,PSE
+V00658,2026-05-11,sur ,Julián Pérez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,257673.4,257673.4,46326.6,Transferencia
+V00734,2026-03-01,Centro,Camila Torres,Redes,Router WiFi,1.0,230000,0.1,207000.0,182381.27,182381.27,24618.73,Efectivo
+V01242,2026-02-08,Centro,Julián Pérez,Redes,Switch 8 puertos,1.0,185000,0.05,175750.0,146899.46,146899.46,28850.54,PSE
+V01300,2026-08-25,Sur,Laura Gómez,Almacenamiento,Memoria USB 64GB,3.0,48000,0.0,144000.0,33486.94,100460.82,43539.18,Tarjeta crédito
+V00915,2026-05-20,Centro,Laura Gómez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,31699.11,31699.11,16300.89,Tarjeta crédito
+V01144,2026-10-28,Centro,Natalia Rojas,Computadores,PC Escritorio,2.0,2450000,0.03,4753000.0,1713856.79,3427713.58,1325286.42,Tarjeta débito
+V00082,2026-08-27,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,2.0,980000,0.05,1862000.0,759429.72,1518859.44,343140.56,PSE
+V00790,2026-05-17,Centro,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,48939.88,48939.88,16060.12,Tarjeta crédito
+V00017,2026-05-15,Sur,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,620233.06,620233.06,81766.94,PSE
+V00203,2026-07-04,Centro,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,624380.34,624380.34,257619.66,PSE
+V00905,2026-08-12,Centro,Julián Pérez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,128143.37,128143.37,56856.63,Efectivo
+V00792,2026-09-04,Centro,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,540680.78,540680.78,80319.22,PSE
+V00141,2026-09-08,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.03,63050.0,48813.98,48813.98,14236.02,Tarjeta crédito
+V00823,2026-01-23,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,485452.52,1456357.56,613642.44,PSE
+V00861,2026-08-30,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,771111.64,771111.64,110888.36,Tarjeta crédito
+V00486,2026-09-04,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,522772.14,522772.14,167227.86,Efectivo
+V00782,2026-11-01,Sur,Andrés Ruiz,Accesorios,Mouse óptico,1.0,45000,0.05,42750.0,28727.47,28727.47,14022.53,PSE
+V00163,2026-06-09,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,638452.22,638452.22,341547.78,PSE
+V01320,2026-08-04,Centro,Andrés Ruiz,Almacenamiento,Disco externo 2TB,3.0,410000,0.1,1107000.0,277972.17,833916.51,273083.49,Transferencia
+V01355,2026-03-04,Norte,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,134216.03,134216.03,14283.97,Efectivo
+V00208,2026-09-21,Norte,Natalia Rojas,Computadores,Portátil Lenovo,3.0,2850000,0.0,8550000.0,2299021.46,6897064.38,1652935.62,Transferencia
+V00807,2026-04-16,Centro,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.03,320100.0,125147.82,250295.64,69804.36,Tarjeta crédito
+V01143,2026-12-06,Centro,Laura Gómez,Redes,Router WiFi,1.0,230000,0.05,218500.0,169203.72,169203.72,49296.28,Efectivo
+V01330,2026-10-02,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,2.0,$ 690.000,0.0,1380000.0,468775.31,937550.62,442449.38,Transferencia
+V01335,2026-01-17,Centro,Camila Torres,Computadores,Portátil Lenovo,2.0,2850000,0.1,5130000.0,2112793.27,4225586.54,904413.46,Tarjeta crédito
+V00044,2026-02-27,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,717537.75,1435075.5,466124.5,Tarjeta débito
+V00019,2026-01-10,sur ,Camila Torres,Almacenamiento,Disco externo 2TB,3.0,410000,0.05,1168500.0,280780.8,842342.4,326157.6,Tarjeta crédito
+V00959,2026-11-05,Centro,Camila Torres,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,920858.88,1841717.76,458282.24,Efectivo
+V00563,2026-07-30,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.05,1092500.0,750086.64,750086.64,342413.36,Efectivo
+V00455,2026-08-31,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,642406.4,642406.4,308193.6,Tarjeta crédito
+V00505,2026-06-24,Norte,Santiago Díaz,Redes,Switch 8 puertos,1.0,185000,0.1,166500.0,122904.64,122904.64,43595.36,Tarjeta crédito
+V00431,2026-04-08,Norte,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,32938.51,32938.51,15061.49,PSE
+V00318,2026-08-16,Norte,Camila Torres,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,101074.01,101074.01,23925.99,Efectivo
+V01371,2026-09-23,Norte,Laura Gómez,Impresoras,Impresora multifuncional,2.0,780000,0.05,1482000.0,578361.91,1156723.82,325276.18,Efectivo
+V00521,2026-10-10,Centro,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,784910.42,784910.42,250089.58,Tarjeta crédito
+V00114,2026-03-11,Centro,Camila Torres,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,230927.42,230927.42,73072.58,Transferencia
+V00540,2026-10-07,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,1.5,780000.0,600093.61,600093.61,179906.39,Tarjeta débito
+V00654,2026-10-23,Norte,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,50261.68,50261.68,14738.32,Transferencia
+V00006,2026-11-13,Norte,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2436230.89,2436230.89,663769.11,Tarjeta débito
+V00492,2026-07-17,Sur,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2090536.52,2090536.52,916463.48,Transferencia
+V00421,2026-11-11,Norte,Andrés Ruiz,Redes,Switch 8 puertos,1.0,185000,0.05,175750.0,140361.73,140361.73,35388.27,PSE
+V00100,2026-11-17,Sur,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1905035.73,1905035.73,544964.27,Tarjeta débito
+V00530,2026-11-15,Centro,Laura Gómez, accesorios ,Switch 8 puertos,1.0,185000,0.1,166500.0,137406.94,137406.94,29093.06,Tarjeta crédito
+V00629,2026-03-06, Centro,Julián Pérez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,216455.33,216455.33,103544.67,Efectivo
+V00408,2026-05-21,Norte,Julián Pérez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,148307.26,148307.26,36692.74,Tarjeta débito
+V00370,2026-04-20,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,226566.36,453132.72,186867.28,Tarjeta débito
+V01190,2026-01-03,Sur,Julián Pérez, accesorios ,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,523739.79,523739.79,131760.21,Tarjeta crédito
+V00454,2026-11-22,Centro,Santiago Díaz,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,32446.14,32446.14,11203.86,Efectivo
+V00611,2026-03-16,Centro,Santiago Díaz,Computadores,Portátil HP,2.0,3100000,0.03,6014000.0,2313661.56,4627323.12,1386676.88,Tarjeta crédito
+V00103,2026-08-13,Centro,Natalia Rojas,Redes,Switch 8 puertos,4.0,185000,0.05,703000.0,134679.32,538717.28,164282.72,Efectivo
+V00276,2026-06-07,Sur,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,819347.01,1638694.02,546305.98,Transferencia
+V00270,2026-12-20,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,758488.85,1516977.7,247022.3,Tarjeta crédito
+V00667,2026-01-26,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,212531.02,212531.02,75468.98,Transferencia
+V00354,2026-03-26,Sur,Andrés Ruiz,Redes,Switch 8 puertos,3.0,185000,0.05,527250.0,138112.51,414337.53,112912.47,Tarjeta débito
+V00896,2026-02-26,Sur,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,802488.51,802488.51,232511.49,Transferencia
+V00326,2026-06-13,Norte,Santiago Díaz,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,36581.17,36581.17,8418.83,Transferencia
+V01171,2026-01-05,Sur,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,262940.05,525880.1,294119.9,Tarjeta crédito
+V01172,2026-03-17,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,3.0,980000,0.03,2851800.0,740876.26,2222628.78,629171.22,Tarjeta débito
+V00071,2026-10-01,Centro,Julián Pérez,Redes,Router WiFi,3.0,230000,0.0,690000.0,187713.21,563139.63,126860.37,PSE
+V00467,2026-05-13,Sur,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,445456.29,445456.29,223843.71,Tarjeta débito
+V00805,2026-02-21,Sur,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,201004.73,201004.73,102995.27,Transferencia
+V00047,2026-04-01,Norte,Laura Gómez,Impresoras,Impresora multifuncional,4.0,780000,0.0,3120000.0,618478.49,2473913.96,646086.04,Tarjeta débito
+V00863,fecha pendiente,Norte,Santiago Díaz,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1754438.09,3508876.18,1146123.82,Transferencia
+V00731,2026-04-14,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,761449.02,761449.02,218550.98,PSE
+V00398,2026-07-21,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,616342.54,616342.54,163657.46,Tarjeta crédito
+V00913,2026-11-27,Centro,Camila Torres,Redes,Router WiFi,3.0,230000,0.0,690000.0,180490.69,541472.07,148527.93,PSE
+V00051,2026-05-14,Centro,Natalia Rojas,Impresoras,Impresora láser,4.0,1150000,0.0,4600000.0,914718.83,3658875.32,941124.68,Tarjeta crédito
+V00409,2026-09-13,Norte,Natalia Rojas,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1836166.42,3672332.84,1227667.16,Transferencia
+V01086,2026-06-27,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,662841.67,662841.67,317158.33,PSE
+V00132,2026-07-06,Sur,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.03,63050.0,40733.74,40733.74,22316.26,Efectivo
+V00789,2026-08-17,Centro,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,1909839.92,1909839.92,655160.08,Tarjeta débito
+V00273,2026-10-16,Centro,Laura Gómez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,30509.79,30509.79,17490.21,PSE
+V00772,2026-05-14,Sur,Andrés Ruiz,Redes,Router WiFi,2.0,230000,0.0,460000.0,179760.67,359521.34,100478.66,Transferencia
+V01055,2026-03-07,Centro,Julián Pérez,Impresoras,Impresora láser,3.0,1150000,0.1,3105000.0,727956.49,2183869.47,921130.53,Efectivo
+V00599,2026-09-27,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.05,45600.0,30991.16,30991.16,14608.84,PSE
+V00005,2026-01-23,Sur,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,577781.26,577781.26,202218.74,PSE
+V01225,2026-08-08,Sur,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.1,2205000.0,1925619.52,1925619.52,279380.48,Efectivo
+V00879,2026-04-09,Norte,Andrés Ruiz,Computadores,Portátil Lenovo,3.0,2850000,0.0,8550000.0,2068438.08,6205314.24,2344685.76,PSE
+V00639,2026-10-02,Centro,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.1,85500.0,61824.45,61824.45,23675.55,Transferencia
+V00582,2026-01-20,Sur,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1812622.65,1812622.65,1037377.35,Transferencia
+V00830,2026-01-29,Sur,Santiago Díaz,Redes,Router WiFi,2.0,230000,0.0,460000.0,176445.0,352890.0,107110.0,Tarjeta crédito
+V00549,2026-06-06,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,3.0,980000,0.03,2851800.0,694890.16,2084670.48,767129.52,Efectivo
+V00475,2026-06-14,Sur,Andrés Ruiz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1984533.62,1984533.62,465466.38,Efectivo
+V01079,2026-05-01,Norte,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,554124.49,554124.49,225875.51,Tarjeta crédito
+V00682,2026-01-10,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,753500.58,753500.58,197099.42,Tarjeta crédito
+V00359,2026-05-23,Sur,Camila Torres,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1716396.88,3432793.76,1467206.24,Transferencia
+V00685,2026-11-17,Sur,Andrés Ruiz,Redes,Switch 8 puertos,1.0,185000,0.1,166500.0,137360.59,137360.59,29139.41,Transferencia
+V00435,2026-08-30,Norte,Santiago Díaz,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2408623.48,7225870.44,2074129.56,Tarjeta crédito
+V00208,2026-09-21,Norte,Natalia Rojas,Computadores,Portátil Lenovo,3.0,2850000,0.0,8550000.0,2299021.46,6897064.38,1652935.62,Transferencia
+V01405,2026-05-07,Centro,Laura Gómez,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2063298.86,2063298.86,786701.14, efectivo
+V00759,2026-07-04,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,504448.18,504448.18,185551.82,Tarjeta crédito
+V01328,2026-11-13,Sur,Natalia Rojas,Impresoras,Impresora multifuncional,2.0,780000,0.05,1482000.0,507475.58,1014951.16,467048.84,Efectivo
+V01309,2026-11-02,Centro,Laura Gómez,Accesorios,Webcam HD,3.0,165000,0.05,470250.0,128141.39,384424.17,85825.83,PSE
+V01343,2026-02-02,Norte,Andrés Ruiz,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,623671.57,1247343.14,312656.86,Efectivo
+V00638,2026-09-13,Centro,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,43533.39,43533.39,21466.61,PSE
+V00825,2026-07-28,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,523456.06,1046912.12,333087.88,Tarjeta crédito
+V00951,2026-05-20,Sur,Santiago Díaz,Accesorios,Mouse óptico,3.0,45000,0.1,121500.0,32478.64,97435.92,24064.08,PSE
+V00838,2026-09-24,Sur,Laura Gómez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1947746.64,1947746.64,502253.36,Tarjeta crédito
+V00189,2026-11-13,Centro,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.0,65000.0,51693.11,51693.11,13306.89,Transferencia
+V00186,2026-12-10,Sur,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,129135.1,258270.2,71729.8,PSE
+V00760,2026-03-15,Sur,Julián Pérez,Redes,Router WiFi,1.0,230000,0.0,230000.0,172425.91,172425.91,57574.09,Transferencia
+V00603,2026-07-10,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,744939.67,744939.67,205660.33,Tarjeta crédito
+V01379,2026-01-24,Centro,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,228644.37,228644.37,91355.63,Tarjeta crédito
+V00344,2026-08-23,Sur,Andrés Ruiz,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,793956.53,1587913.06,712086.94,Tarjeta crédito
+V01150,2026-04-09,Norte,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,600586.85,600586.85,179413.15,Transferencia
+V00008,2026-07-01,Centro,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,107667.59,215335.18,114664.82,Tarjeta crédito
+V00775,2026-08-26,Norte,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1544736.37,1544736.37,905263.63,Tarjeta crédito
+V01189,2026-10-03,Sur,Santiago Díaz,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,322845.8,322845.8,66654.2,Efectivo
+V00216,2026-07-16,Sur,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,478353.33,478353.33,142646.67,PSE
+V00110,2026-08-13,Sur,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2295773.47,2295773.47,554226.53,Efectivo
+V00220,2026-03-11,Centro,Julián Pérez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.03,93120.0,31681.71,63363.42,29756.58,Tarjeta débito
+V00758,2026-07-27,Norte,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,49553.06,49553.06,15446.94,PSE
+V00604,2026-02-21,Sur,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.05,1482000.0,590617.86,1181235.72,300764.28,Tarjeta débito
+V01188,2026-12-25,Centro,Julián Pérez,Accesorios,Teclado inalámbrico,2.0,95000,0.05,180500.0,62412.91,124825.82,55674.18,PSE
+V00577,2026-07-31,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,5.0,48000,0.03,232800.0,37007.73,185038.65,47761.35,Transferencia
+V00028,2026-04-08,Sur,Julián Pérez,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,770190.96,2310572.88,1139427.12,Tarjeta débito
+V00231,2026-05-16,Sur,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,2206482.75,2206482.75,358517.25,PSE
+V00507,2026-07-21,Centro,Julián Pérez,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,1996862.4,3993724.8,2206275.2,Tarjeta débito
+V00416,2026-09-10,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,322809.14,322809.14,87190.86,Tarjeta débito
+V00053,2026-08-12,Centro,Natalia Rojas,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2079927.95,6239783.85,3060216.15,PSE
+V01234,2026-07-06,Norte,Camila Torres,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,259093.0,259093.0,60907.0,Efectivo
+V00887,2026-04-12,Norte,Andrés Ruiz,Computadores,PC Escritorio,4.0,2450000,0.0,9800000.0,1550708.1,6202832.4,3597167.6,PSE
+V01354,2026-09-10, centro ,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,96865.34,96865.34,21884.66,Transferencia
+V00559,2026-02-09,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,722785.05,1445570.1,514429.9,Transferencia
+V00197,2026-02-20,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,533314.84,533314.84,246685.16,Tarjeta crédito
+V01314,2026-07-09,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,4.0,690000,0.05,2622000.0,559604.41,2238417.64,383582.36,Tarjeta crédito
+V00984,2026-08-01,NORTE,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,441724.71,441724.71,227575.29,Tarjeta débito
+V00919,2026-03-04,Norte,Camila Torres,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,32045.54,32045.54,15954.46,PSE
+V00065,2026-08-19,Norte,Andrés Ruiz,Impresoras,Impresora láser,3.0,1150000,0.1,3105000.0,911143.83,2733431.49,371568.51,Tarjeta crédito
+V01331,2026-11-23,Sur,Laura Gómez,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,70821.32,70821.32,24178.68,Efectivo
+V00070,2026-01-15,Norte,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,551590.41,551590.41,228409.59,Transferencia
+V01161,2026-09-16,Centro,Andrés Ruiz,Accesorios,Mouse óptico,2.0,45000,0.05,85500.0,35786.11,71572.22,13927.78,Transferencia
+V00996,2026-12-05,Sur,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,602034.01,602034.01,154565.99,PSE
+V00380,2026-02-03,Norte,Santiago Díaz,Almacenamiento,Disco externo 2TB,2.0,410000,0.1,738000.0,310046.57,620093.14,117906.86,Transferencia
+V00268,2026-06-18,Norte,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2389329.12,2389329.12,617670.88,PSE
+V01116,2026-03-27,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.1,1242000.0,450967.84,901935.68,340064.32,PSE
+V01136,2026-02-06,Norte,Andrés Ruiz,COMPUTADORES,Webcam HD,1.0,165000,0.05,156750.0,122298.84,122298.84,34451.16,Transferencia
+V00139,2026-06-05,Norte,Laura Gómez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,149711.68,149711.68,35288.32,Efectivo
+V00575,2026-06-11,Norte,Camila Torres,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,242417.07,242417.07,77582.93,
+V00219,2026-05-14,Sur,Julián Pérez,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,773208.64,2319625.92,1130374.08,Tarjeta débito
+V00601,2026-07-14,Sur,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,$ 868.044,1736087.4,563912.6,Tarjeta crédito
+V00358,2026-11-18,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.05,931000.0,731550.79,731550.79,199449.21,Transferencia
+V00484,2026-02-28,Centro,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,501966.59,501966.59,239033.41,Tarjeta débito
+V01256,2026-02-12,Norte,Andrés Ruiz,Computadores,PC Escritorio,4.0,2450000,0.0,9800000.0,1640688.04,6562752.16,3237247.84,PSE
+V00236,2026-11-12,Norte,Andrés Ruiz,COMPUTADORES,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,558263.12,558263.12,131736.88,Tarjeta débito
+V00655,2026-04-03,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,42468.52,42468.52,22531.48,PSE
+V00238,2026-05-04,Centro,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,562449.34,562449.34,194150.66,Tarjeta crédito
+V01252,2026-08-24,Centro,Andrés Ruiz,Accesorios,Mouse óptico,3.0,45000,0.0,135000.0,32363.65,97090.95,37909.05,Tarjeta débito
+V01162,2026-08-28,Centro,Julián Pérez,Computadores,Portátil HP,3.0,3100000,0.05,8835000.0,2534076.16,7602228.48,1232771.52,Efectivo
+V00973,2026-11-17,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,654988.92,1309977.84,454022.16,Efectivo
+V01054,2026-03-05,Centro,Laura Gómez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,34045.98,68091.96,18308.04,Efectivo
+V00960,2026-10-16,Sur,Julián Pérez,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,32187.96,32187.96,11462.04,Efectivo
+V00101,2026-05-17,Centro,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,506842.35,506842.35,195157.65,Efectivo
+V00333,2026-07-24,Norte,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.1,58500.0,49107.13,49107.13,9392.87,
+V00938,2026-04-07,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,5.0,690000,0.0,3450000.0,528085.71,2640428.55,809571.45,Transferencia
+V01046,2026-04-09,Sur,Laura Gómez,Accesorios,Mouse óptico,3.0,45000,0.1,121500.0,34940.27,104820.81,16679.19,PSE
+V01112,2026-12-12,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,,980000,0.0,980000.0,747624.81,747624.81,232375.19,Transferencia
+V01200,2026-05-19,Centro,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.05,156750.0,110467.42,110467.42,46282.58,Efectivo
+V00259,2026-08-30,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,473380.52,473380.52,195919.48,Tarjeta débito
+V00717,2026-10-20,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,2.0,320000,0.05,608000.0,202123.81,404247.62,203752.38,PSE
+V01312,2026-11-24,Sur,Laura Gómez,Redes,Router WiFi,5.0,230000,0.0,1150000.0,171777.48,858887.4,291112.6,Efectivo
+V01021,2026-09-01,Sur,Laura Gómez,Almacenamiento,Disco externo 2TB,2.0,410000,0.05,779000.0,296983.81,593967.62,185032.38,Efectivo
+V01347,2026-10-15,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,783753.82,1567507.64,392492.36,Tarjeta crédito
+V00818,2026-03-07,Centro,Santiago Díaz,Redes,Router WiFi,2.0,230000,0.0,460000.0,151901.7,303803.4,156196.6,PSE
+V00438,2026-10-05,Norte,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.1,58500.0,44769.29,44769.29,13730.71,Tarjeta débito
+V00553,2026-05-29,Centro,Julián Pérez,Accesorios,Webcam HD,1.0,165000,0.05,156750.0,126496.49,126496.49,30253.51,PSE
+V00858,2026-08-01,Centro,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,626248.04,626248.04,$ 75.752,Transferencia
+V00073,2026-07-14,Norte,Julián Pérez,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,790625.13,790625.13,359374.87,Tarjeta crédito
+V00832,2026-06-21,Centro,Natalia Rojas,Redes,Router WiFi,2.0,230000,0.0,460000.0,148966.67,297933.34,162066.66,Efectivo
+V00085,2026-05-22,Sur,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,95029.59,95029.59,23720.41,PSE
+V00545,2026-10-25,Norte,Camila Torres,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,1982885.49,3965770.98,2234229.02,Tarjeta crédito
+V00872,2026-11-02,Sur,Camila Torres,Accesorios,Diadema USB,1.0,125000,0.03,121250.0,99743.16,99743.16,21506.84,Tarjeta débito
+V01134,2026-09-04,Centro,,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,321407.51,642815.02,177184.98,Transferencia
+V01217,2026-06-18,Norte,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,854571.96,854571.96,295428.04,Efectivo
+V00986,2026-11-13,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,3.0,320000,0.0,960000.0,225959.71,677879.13,282120.87,PSE
+V00853,2026-09-19,Centro,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,35550.45,35550.45,12449.55,Tarjeta crédito
+V00793,2026-11-28,Centro,Camila Torres,Accesorios,Diadema USB,2.0,125000,0.03,242500.0,78879.87,157759.74,84740.26,PSE
+V01308,2026-12-19,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,4.0,980000,0.03,3802400.0,700797.89,2803191.56,999208.44,Transferencia
+V00656,2026-06-30,Norte,Natalia Rojas,Accesorios,Mouse óptico,1.0,45000,0.05,42750.0,31887.11,31887.11,10862.89,Tarjeta crédito
+V00369,2026-12-13,Centro,Laura Gómez,Monitores,Monitor 27 pulgadas,N/A,980000,0.0,1960000.0,733348.93,1466697.86,493302.14,PSE
+V00451,2026-07-28,Sur,Julián Pérez,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,271534.02,271534.02,126165.98,PSE
+V00278,2026-08-30,Centro,Camila Torres,Almacenamiento,Disco SSD 1TB,4.0,320000,0.0,1280000.0,261512.78,1046051.12,233948.88,Transferencia
+V00679,2026-12-04,Norte,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,525924.42,525924.42,176075.58,Efectivo
+V01401,2026-11-01,Centro,Camila Torres,Computadores,Portátil HP,3.0,3100000,0.1,8370000.0,1988370.33,5965110.99,2404889.01,PSE
+V01207,2026-04-04,Norte,Camila Torres,Redes,Router WiFi,2.0,230000,0.03,446200.0,175112.19,350224.38,95975.62,Transferencia
+V00811,2026-03-18,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,42818.35,42818.35,22181.65,Transferencia
+V00572,2026-12-23,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,676301.49,1352602.98,548597.02,Transferencia
+V01117,2026-04-17,Sur,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,2039519.47,2039519.47,750480.53,Transferencia
+V00652,2026-09-23,Centro,Laura Gómez, accesorios ,Router WiFi,3.0,230000,0.0,690000.0,186051.76,558155.28,131844.72,Tarjeta débito
+V00133,2026-10-04,Norte,Natalia Rojas,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,82519.87,165039.74,84960.26,PSE
+V00092,2026-03-06,Sur,Julián Pérez,Accesorios,Teclado inalámbrico,4.0,95000,0.05,361000.0,64450.6,257802.4,103197.6,Efectivo
+V01184,2026-11-29,Norte,Camila Torres,Redes,Adaptador de red,2.0,65000,0.03,126100.0,51543.65,103087.3,23012.7,Transferencia
+V00594,2026-04-02,Norte,Camila Torres,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,1969137.87,3938275.74,2261724.26,Tarjeta crédito
+V00628,2026-06-14,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.05,45600.0,34483.16,34483.16,11116.84,Efectivo
+V00429,2026-03-24,Sur,Laura Gómez,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,75770.69,75770.69,19229.31,PSE
+V01031,2026-03-14,Norte,Natalia Rojas,Impresoras,Impresora multifuncional,3.0,780000,0.05,2223000.0,515339.28,1546017.84,676982.16,Tarjeta débito
+V00611,2026-03-16,Centro,Santiago Díaz,Computadores,Portátil HP,2.0,3100000,0.03,6014000.0,2313661.56,4627323.12,1386676.88,Tarjeta crédito
+V00345,2026-05-03,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,279881.23,279881.23,130118.77,Tarjeta débito
+V01305,2026-05-10,Sur,Andrés Ruiz,Computadores,Portátil Lenovo,3.0,2850000,0.1,7695000.0,2008064.6,6024193.8,1670806.2,Efectivo
+V00779,2026-12-12,Sur,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.05,90250.0,66331.92,66331.92,23918.08,PSE
+V00649,2026-10-30,Norte,Laura Gómez,Redes,Switch 8 puertos,2.0,185000,0.05,351500.0,137786.91,275573.82,75926.18,Tarjeta crédito
+V00426,2026-07-17,Norte,Santiago Díaz,Accesorios,Diadema USB,2.0,125000,0.1,225000.0,77532.03,155064.06,69935.94,Transferencia
+V01035,13/03/2026,Sur,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,1998245.72,1998245.72,791754.28,Tarjeta crédito
+V00770,2026-09-16,Centro,Camila Torres,Redes,Adaptador de red,1.0,65000,0.03,63050.0,41372.63,41372.63,21677.37,Tarjeta crédito
+V01007,2026-07-30,Centro,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,747081.52,747081.52,232918.48,Efectivo
+V01037,2026-08-24,Sur,Camila Torres,Accesorios,Mouse óptico,2.0,45000,0.0,90000.0,30974.67,61949.34,28050.66,Efectivo
+V00949,2026-07-02,Sur,Natalia Rojas,Impresoras,Impresora multifuncional,5.0,780000,0.03,3783000.0,489963.51,2449817.55,1333182.45,Transferencia
+V00107,2026-09-11,Norte,Santiago Díaz,Accesorios,Teclado inalámbrico,3.0,95000,0.0,285000.0,66721.26,200163.78,84836.22,Transferencia
+V00519,2026-12-12,Sur,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,204958.72,204958.72,105441.28,Tarjeta débito
+V00668,2026-03-17,Centro,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,606273.45,606273.45,173726.55,Efectivo
+V00095,2026-08-02,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,30897.13,30897.13,17102.87,PSE
+V00724,2026-11-12,Centro,Andrés Ruiz,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1873954.35,1873954.35,502545.65,Tarjeta débito
+V00798,2026-03-02,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,1948545.01,1948545.01,841454.99,PSE
+V01251,2026-04-29,Sur,Santiago Díaz,Accesorios,Mouse óptico,2.0,45000,0.03,87300.0,29300.77,58601.54,28698.46,Transferencia
+V00376,2026-08-30,Centro,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,752737.17,752737.17,282262.83,PSE
+V00767,2026-01-06,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,34896.32,69792.64,26207.36,tarjeta crédito
+V00027,2026-12-01,Sur,Laura Gómez,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,104087.65,104087.65,44412.35,Efectivo
+V00672,2026-04-08,Norte,Camila Torres,Computadores,Portátil Lenovo,2.0,2850000,0.03,5529000.0,1975202.56,3950405.12,1578594.88,PSE
+V00982,2026-12-11,Sur,Santiago Díaz,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,795721.46,1591442.92,309757.08,Tarjeta crédito
+V00847,2026-03-16,Norte,Camila Torres,Accesorios,Teclado inalámbrico,4.0,95000,0.03,368600.0,76590.31,306361.24,62238.76,Tarjeta débito
+V01397,2026-08-27,Norte,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,795400.0,283243.9,566487.8,228912.2,Transferencia
+V01333,2026-07-31,Centro,Julián Pérez,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,35058.97,35058.97,8591.03,Efectivo
+V00346,2026-10-22,Norte,Julián Pérez,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,33267.83,33267.83,10382.17,Tarjeta débito
+V00233,2026-03-22,Norte,Julián Pérez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,140178.7,140178.7,44821.3,Transferencia
+V01370,2026-08-05,Centro,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,862183.0,862183.0,287817.0,Tarjeta débito
+V00828,2026-02-06,Norte,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,130692.63,261385.26,68614.74,Tarjeta crédito
+V00567,2026-12-18,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.05,1311000.0,464303.86,928607.72,382392.28,PSE
+V00979,2026-08-02,Norte,Laura Gómez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,38331.62,76663.24,19336.76,Transferencia
+V00778,2026-11-30,Norte,Camila Torres,Computadores,PC Escritorio,2.0,2450000,0.03,4753000.0,1818137.93,3636275.86,1116724.14,Tarjeta crédito
+V01160,2026-12-25,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2533860.31,2533860.31,473139.69,Transferencia
+V00289,2026-10-03,Norte,Andrés Ruiz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,128629.03,128629.03,56370.97,Tarjeta débito
+V00981,2026-12-17,Norte,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.05,1092500.0,763531.54,763531.54,328968.46,Transferencia
+V01450,2026-01-15,Norte,Santiago Díaz,Accesorios,Diadema USB,3.0,125000,0.05,356250.0,82913.6,248740.8,107509.2,PSE
+V00698,2026-05-06,Sur,Natalia Rojas,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,914889.39,2744668.17,705331.83,Transferencia
+V00365,2026-12-25,Centro,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.03,63050.0,48432.86,48432.86,14617.14,Efectivo
+V00284,2026-08-17,Sur,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2105548.16,2105548.16,744451.84,Efectivo
+V01445,2026-10-11,Centro,Laura Gómez,Monitores,Monitor 24 pulgadas,3.0,690000,0.05,1966500.0,459613.96,1378841.88,587658.12,Tarjeta crédito
+V01321,2026-06-29,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.03,46560.0,38885.29,38885.29,7674.71,Transferencia
+V00079,2026-03-03,Sur,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.1,4410000.0,1813201.69,3626403.38,783596.62,Tarjeta crédito
+V01073,2026-03-15,Centro,Andrés Ruiz,Almacenamiento,Disco externo 2TB,3.0,410000,0.1,1107000.0,259560.96,778682.88,328317.12,Tarjeta débito
+V00502,2026-10-09,Centro,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,489189.78,489189.78,$ 267.410,PSE
+V01180,2026-10-22,Centro,Santiago Díaz,Redes,Router WiFi,N/A,230000,0.0,460000.0,159262.39,318524.78,141475.22,Tarjeta débito
+V00867,2026-06-11,Sur,Camila Torres,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1677077.36,3354154.72,1300845.28,Tarjeta crédito
+V00528,2026-06-28,Centro,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,224218.69,224218.69,79781.31,Tarjeta crédito
+V01179,2026-05-30,Centro,Andrés Ruiz,Redes,Router WiFi,2.0,230000,0.03,446200.0,$ 174.614,349227.9,96972.1,TRANSFERENCIA 
+V01369,2026-08-09,Sur,Camila Torres,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2168095.36,2168095.36,931904.64,Efectivo
+V00755,2026-06-26,Centro,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,313058.88,313058.88,84641.12,Efectivo
+V00833,2026-12-26,Centro,Santiago Díaz,Redes,Switch 8 puertos,2.0,185000,0.05,351500.0,146931.86,293863.72,57636.28,Tarjeta débito
+V00500,2026-10-09,Sur,Julián Pérez,Monitores,Monitor 27 pulgadas,4.0,980000,0.0,3920000.0,$ 706.958,2827832.6,1092167.4,Transferencia
+V00282,2026-04-28,Centro,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.05,61750.0,45230.59,45230.59,16519.41,Tarjeta crédito
+V00495,2026-02-02,Norte,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,814358.21,814358.21,301141.79,Tarjeta crédito
+V01380,2026-06-21,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,441598.96,883197.92,496802.08,Tarjeta crédito
+V00038,2026-02-07,Sur,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.05,2707500.0,2334774.98,2334774.98,372725.02,PSE
+V00945,2026-03-01,Norte,Laura Gómez,Computadores,Portátil HP,2.0,3100000,0.03,6014000.0,2009913.36,4019826.72,1994173.28,Tarjeta débito
+V00489,2026-05-29,Norte,Santiago Díaz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,131146.63,131146.63,33853.37,Tarjeta crédito
+V01187,2026-06-02,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,745336.45,745336.45,136663.55,Efectivo
+V00802,2026-04-14,Norte,Camila Torres,Computadores,Portátil HP,2.0,3100000,0.05,5890000.0,2058754.97,4117509.94,1772490.06,Transferencia
+V00647,2026-09-25,Sur,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,80261.6,80261.6,44738.4,Efectivo
+V00106,2026-08-29,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,2.0,48000,0.03,$ 93.120,39062.93,78125.86,14994.14,Tarjeta crédito
+V00933,2026-07-13,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,482102.2,482102.2,207897.8,Efectivo
+V00904,2026-04-16,Norte,Julián Pérez,COMPUTADORES,Teclado inalámbrico,3.0,95000,0.0,285000.0,$ 72.026,216079.26,68920.74,PSE
+V00126,2026-08-27,Norte,Santiago Díaz,monitores ,Switch 8 puertos,1.0,185000,0.1,166500.0,115047.7,115047.7,51452.3,PSE
+V00817,2026-07-18,Norte,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.05,2945000.0,2204094.34,2204094.34,740905.66,Transferencia
+V00980,2026-03-24,Norte,Santiago Díaz,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,289970.86,289970.86,79029.14,Tarjeta débito
+V01358,2026-06-18,Sur,Natalia Rojas,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,60325.8,60325.8,34674.2,Transferencia
+V00993,2026-09-29,Norte,Andrés Ruiz,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,110399.89,110399.89,38100.11,Tarjeta débito
+V00385,2026-09-12,Norte,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,238562.1,238562.1,65437.9,Tarjeta crédito
+V00850,2026-03-01,Norte,Laura Gómez,Redes,Switch 8 puertos,3.0,185000,0.0,555000.0,139786.31,419358.93,135641.07,Transferencia
+V00162,2026-01-16,Centro,Santiago Díaz,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,314959.46,314959.46,95040.54,PSE
+V01337,2026-07-06,Centro,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,212243.62,212243.62,107756.38,Efectivo
+V00490,2026-03-12,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,485108.88,485108.88,294891.12,Tarjeta débito
+V01199,2026-11-06,Centro,Julián Pérez,Redes,Switch 8 puertos,2.0,185000,0.1,333000.0,145058.8,290117.6,42882.4,Tarjeta débito
+V00374,2026-05-03,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,516971.43,1033942.86,346057.14,Efectivo
+V00442,2026-08-11,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,564182.63,564182.63,125817.37,Tarjeta débito
+V00632,2026-01-07,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,540580.6,1621741.8,448258.2,Tarjeta débito
+V00771,2026-02-27,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,610383.79,610383.79,369616.21,PSE
+V01194,2026-06-30,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,$ 980.000,0.05,1862000.0,786113.5,1572227.0,289773.0,PSE
+V00640,2026-08-13,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,5.0,980000,0.1,4410000.0,755912.71,3779563.55,630436.45,Efectivo
+V00970,2026-09-02,Norte,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1864889.15,1864889.15,985110.85,Transferencia
+V01151,2026-05-31,Centro,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.1,58500.0,42459.64,42459.64,16040.36,Efectivo
+V00375,2026-01-07,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,711144.15,1422288.3,537711.7,Tarjeta débito
+V01008,2026-12-13,Sur,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,495779.34,495779.34,260820.66,PSE
+V00727,2026-10-02,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,32788.83,65577.66,20822.34,PSE
+V01214,2026-07-14,Centro,Camila Torres,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,31704.5,31704.5,13295.5,Efectivo
+V00119,2026-08-22,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,3.0,980000,0.03,2851800.0,627143.49,1881430.47,970369.53,Tarjeta débito
+V00854,2026-07-10,Centro,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.03,1513200.0,541262.27,1082524.54,430675.46,Tarjeta crédito
+V01439,2026-01-08,Sur,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.05,2707500.0,2090787.71,2090787.71,616712.29,Efectivo
+V01414,2026-10-16,Norte,Julián Pérez,Computadores,Portátil Lenovo,2.0,2850000,0.0,5700000.0,2140882.03,4281764.06,1418235.94,Tarjeta débito
+V01165,2026-03-11, centro ,Santiago Díaz,Redes,Switch 8 puertos,4.0,185000,0.1,666000.0,119254.63,477018.52,188981.48,Transferencia
+V00784,2026-12-05,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,468450.47,936900.94,443099.06,Transferencia
+V00415,2026-10-30,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,3.0,980000,0.1,2646000.0,677921.49,2033764.47,612235.53,Tarjeta crédito
+V00814,2026-08-16,Sur,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2476949.09,2476949.09,623050.91,Tarjeta crédito
+V00765,2026-05-24,Norte,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,565719.66,565719.66,136280.34,Efectivo
+V00128,2026-02-24,Centro,Julián Pérez,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,909267.16,909267.16,206232.84,PSE
+V01211,2026-12-13,Sur,Santiago Díaz,Redes,Router WiFi,1.0,230000,0.05,218500.0,174115.61,174115.61,44384.39,Efectivo
+V00888,2026-05-23,Sur,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,596731.28,596731.28,159868.72,PSE
+V00573,2026-02-12,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,785976.73,785976.73,194023.27,PSE
+V01019,2026-03-26,Sur,Laura Gómez, accesorios ,Switch 8 puertos,2.0,185000,0.1,333000.0,117975.61,235951.22,97048.78,PSE
+V01143,2026-12-06,Centro,Laura Gómez,Redes,Router WiFi,1.0,230000,0.05,218500.0,169203.72,169203.72,49296.28,Efectivo
+V00673,2026-11-12,Norte,Natalia Rojas,Redes,Router WiFi,2.0,230000,0.0,460000.0,188031.99,376063.98,83936.02,Tarjeta débito
+V00400,2026-10-02,Norte,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,$ 1.998.712,1998712.15,851287.85,Transferencia
+V00739,2026-11-10,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,621563.6,1243127.2,716872.8,Transferencia
+V00552,2026-10-04,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,2.0,690000,0.05,1311000.0,$ 551.170,1102340.12,208659.88,Tarjeta débito
+V00565,2026-10-16,Sur,Laura Gómez,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,33294.22,33294.22,10355.78,Tarjeta crédito
+V00175,2026-12-02,Centro,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.05,931000.0,637562.48,637562.48,293437.52,Transferencia
+V00321,2026-05-05,Sur,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.1,2070000.0,920261.29,1840522.58,229477.42,Tarjeta débito
+V00525,2026-08-27,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,428579.03,857158.06,522841.94,Efectivo
+V00470,2026-12-15,Norte,Natalia Rojas,Computadores,Portátil HP,3.0,3100000,0.05,8835000.0,1996285.88,5988857.64,2846142.36,Tarjeta crédito
+V01239,2026-05-10,Sur,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,485513.33,485513.33,204486.67,Tarjeta crédito
+V01386,2026-01-22,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,4.0,48000,0.0,192000.0,32729.5,130918.0,61082.0,Tarjeta crédito
+V00801,2026-03-29,Sur,Laura Gómez,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,490753.47,1472260.41,597739.59,Efectivo
+V00080,,Centro,Julián Pérez,monitores ,Memoria USB 64GB,2.0,48000,0.0,96000.0,34617.22,69234.44,26765.56,Transferencia
+V00534,26/12/2026,Sur,Julián Pérez,Redes,Switch 8 puertos,3.0,185000,0.0,555000.0,134596.91,403790.73,151209.27,Efectivo
+V00998,2026-09-28,Sur,Andrés Ruiz,Accesorios,Diadema USB,3.0,125000,0.0,375000.0,98175.09,294525.27,80474.73,Transferencia
+V00458,2026-12-16,Centro,Julián Pérez,Redes,Router WiFi,1.0,230000,0.03,223100.0,166210.94,166210.94,56889.06,Tarjeta débito
+V00291,2026-08-19,Norte,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,584486.11,584486.11,195513.89,PSE
+V00371,2026-03-13,Centro,Natalia Rojas,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,919216.38,2757649.14,692350.86,Transferencia
+V00266,2026-04-09,Centro,Natalia Rojas,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1797212.8,1797212.8,652787.2,Transferencia
+V00589,2026-02-07,Sur,,Computadores,Portátil HP,1.0,3100000,0.05,2945000.0,1988008.27,1988008.27,956991.73,Tarjeta crédito
+V00478,2026-06-25,Norte,Camila Torres,monitores ,Disco externo 2TB,1.0,410000,0.1,369000.0,335828.74,335828.74,33171.26,Tarjeta débito
+V00165,2026-08-01,Norte,Andrés Ruiz,Accesorios,Webcam HD,2.0,165000,0.03,320100.0,122333.51,244667.02,75432.98,PSE
+V01250,2026-04-16,Norte,Andrés Ruiz,Redes,Switch 8 puertos,3.0,185000,0.1,499500.0,137060.64,411181.92,88318.08,Tarjeta crédito
+V00094,2026-12-18,Centro,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2095902.06,2095902.06,754097.94,Tarjeta débito
+V00474,2026-08-08,Norte,Julián Pérez,Computadores,Portátil Lenovo,2.0,2850000,0.1,5130000.0,2011763.54,4023527.08,1106472.92,Efectivo
+V00198,2026-03-13,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,523857.93,523857.93,145442.07,Transferencia
+V00186,2026-12-10,Sur,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,129135.1,258270.2,71729.8,PSE
+V00947,2026-09-09,Centro,Natalia Rojas,Accesorios,Webcam HD,3.0,165000,0.0,495000.0,126616.68,379850.04,115149.96,Transferencia
+V00422,2026-04-01,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,665325.38,665325.38,216674.62,PSE
+V00452,2026-09-17,Norte,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,60146.72,60146.72,34853.28,PSE
+V00257,2026-09-03,Centro,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.03,223100.0,172774.71,172774.71,$ 50.325,PSE
+V00136,2026-07-08,Sur,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.05,2945000.0,1998625.02,1998625.02,946374.98,Tarjeta crédito
+V01033,2026-05-09,Sur,Julián Pérez,Redes,Router WiFi,1.0,230000,0.03,223100.0,155171.94,155171.94,67928.06,Tarjeta crédito
+V00876,2026-02-19,Centro,,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2335903.58,2335903.58,764096.42,Tarjeta débito
+V00052,2026-06-10,Norte,Natalia Rojas,Computadores,Portátil Lenovo,2.0,2850000,0.0,5700000.0,2182270.68,4364541.36,1335458.64, efectivo
+V00813,2026-01-27,Sur,Andrés Ruiz,Accesorios,Diadema USB,2.0,125000,0.03,242500.0,78582.94,157165.88,85334.12,Tarjeta débito
+V00584,2026-09-23,Norte,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,628798.32,628798.32,73201.68,Efectivo
+V01072,2026-05-03,Norte,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,531191.29,531191.29,248808.71,Tarjeta débito
+V01316,2026-04-01,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,30848.45,30848.45,17151.55,Tarjeta crédito
+V01361,2026-05-16,Norte,Santiago Díaz,Accesorios,Diadema USB,2.0,125000,0.03,242500.0,83145.76,166291.52,76208.48,Efectivo
+V00050,2026-02-05,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.03,1338600.0,473100.15,946200.3,392399.7,PSE
+V00342,2026-10-02,Centro,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,720760.19,1441520.38,518479.62,Tarjeta crédito
+V00871,2026-03-09,Centro,Julián Pérez,Redes,Router WiFi,1.0,230000,0.0,230000.0,147962.02,147962.02,82037.98,Tarjeta crédito
+V00527,2026-04-23,Centro,Natalia Rojas,Almacenamiento,Memoria USB 64GB,1.0,48000,0.1,43200.0,32811.45,32811.45,10388.55,Efectivo
+V01313,2026-11-04,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,534665.05,534665.05,120834.95,Tarjeta crédito
+V01048,2026-12-15,Sur,Julián Pérez,Accesorios,Webcam HD,3.0,165000,0.03,480150.0,111343.17,334029.51,146120.49,Transferencia
+V00683,2026-02-01,Sur,Camila Torres,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,84396.96,84396.96,34353.04,Transferencia
+V00463,2026-03-18,Sur,Andrés Ruiz,Accesorios,Diadema USB,2.0,125000,0.1,225000.0,84969.78,169939.56,55060.44,Efectivo
+V00957,2026-07-24,Centro,Laura Gómez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,31468.9,31468.9,16531.1,Tarjeta débito
+V01249,2026-10-26,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,712928.18,712928.18,267071.82,Transferencia
+V01253,2026-01-11,Norte,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,4.0,48000,0.0,192000.0,35976.62,143906.48,48093.52,Tarjeta débito
+V00469,2026-11-21,Sur,Natalia Rojas,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,89263.41,89263.41,35736.59,PSE
+V00648,2026-04-09,Centro,Laura Gómez,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,442573.61,1327720.83,742279.17,PSE
+V01375,2026-02-18,Centro,Natalia Rojas,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,141853.64,283707.28,86292.72,PSE
+V00034,2026-09-29,Centro,Laura Gómez,Computadores,Portátil Lenovo,2.0,2850000,0.05,5415000.0,2291050.66,4582101.32,832898.68,PSE
+V00417,2026-01-11,Sur,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,577459.39,577459.39,202540.61,Efectivo
+V00248,2026-01-27,Sur,Julián Pérez,Impresoras,Impresora láser,4.0,1150000,0.05,4370000.0,845855.91,3383423.64,986576.36,Tarjeta débito
+V01182,2026-08-11,Centro,Santiago Díaz,Computadores,Portátil Lenovo,5.0,2850000,0.1,12825000.0,1959936.92,9799684.6,3025315.4,Transferencia
+V00803,2026-06-14,Centro,Laura Gómez,Accesorios,Teclado inalámbrico,4.0,95000,0.05,361000.0,69271.81,277087.24,83912.76,PSE
+V00440,2026-01-18,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,784544.33,784544.33,166055.67,PSE
+V01303,2026-08-29,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.05,2945000.0,2018559.49,2018559.49,926440.51,Tarjeta débito
+V01111,2026-12-10,Centro,Santiago Díaz,Accesorios,Teclado inalámbrico,1.0,95000,0.03,92150.0,62100.61,62100.61,30049.39,Tarjeta crédito
+V00217,2026-02-09,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,4.0,980000,0.0,3920000.0,694612.1,2778448.4,1141551.6,PSE
+V01434,2026-01-22,Centro,Laura Gómez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1651549.12,1651549.12,798450.88,Transferencia
+V01062,2026-03-17,Norte,Camila Torres,Redes,Switch 8 puertos,1.0,185000,0.05,175750.0,143393.34,143393.34,32356.66,PSE
+V00544,2026-10-09,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,545410.66,545410.66,110089.34,PSE
+V01088,2026-10-10,Norte,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,47005.73,47005.73,17994.27,Transferencia
+V01103,2026-07-16,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,3.0,690000,0.1,1863000.0,487426.57,1462279.71,400720.29,PSE
+V00494,2026-11-10,Centro,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,892207.79,$ 892.208,223292.21,Tarjeta débito
+V01163,2026-12-04,Sur,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,601107.39,601107.39,178892.61,Efectivo
+V00465,2026-10-20,Centro,Camila Torres,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,103465.53,103465.53,45034.47,Tarjeta débito
+V00392,2026-04-11,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,803166.27,803166.27,147433.73,Tarjeta débito
+V01276,2026-04-04,Norte,Santiago Díaz,Computadores,Portátil Lenovo,2.0,2850000,0.03,5529000.0,1852338.82,3704677.64,1824322.36,Tarjeta débito
+V00439,2026-10-02,Sur,Julián Pérez,Almacenamiento,Disco SSD 1TB,3.0,320000,0.05,912000.0,225192.45,675577.35,236422.65,PSE
+V01411,2026-01-18,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,574163.94,1148327.88,411672.12,PSE
+V00583,2026-01-30,Centro,Santiago Díaz,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,333209.45,333209.45,35790.55,Transferencia
+V00573,2026-02-12,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,785976.73,785976.73,194023.27,PSE
+V00327,2026-07-21,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,250655.65,250655.65,69344.35,PSE
+V00969,2026-12-11,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,2.0,690000,0.05,1311000.0,463585.84,927171.68,383828.32,PSE
+V01268,2026-07-31,Sur,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,823696.37,823696.37,291803.63,Tarjeta crédito
+V00466,2026-12-10,Norte,Natalia Rojas,Redes,Adaptador de red,2.0,65000,0.03,126100.0,52084.84,104169.68,21930.32,Tarjeta crédito
+V00554,2026-05-03,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.05,304000.0,199077.87,199077.87,104922.13,Tarjeta débito
+V00062,2026-02-24,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,550987.06,1101974.12,278025.88,Tarjeta débito
+V00419,2026-07-06,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,3.0,410000,0.0,1230000.0,323611.43,970834.29,259165.71,Transferencia
+V01078,2026-09-11,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.05,1862000.0,743723.9,1487447.8,374552.2,PSE
+V00709,2026-11-08,Norte,Andrés Ruiz,Impresoras,Impresora láser,3.0,1150000,0.05,3277500.0,898714.55,2696143.65,581356.35,Tarjeta débito
+V01422,2026-04-14,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,663673.51,663673.51,218326.49,Transferencia
+V00539,2026-08-13,Norte,Julián Pérez,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,143015.15,286030.3,83969.7,Efectivo
+V00156,2026-07-10,Centro,Natalia Rojas,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2191415.71,2191415.71,658584.29,Efectivo
+V00797,2026-09-13,Sur,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.05,931000.0,733707.9,733707.9,197292.1,Efectivo
+V01181,2026-02-19,Norte,Julián Pérez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,925976.63,1851953.26,448046.74,Tarjeta débito
+V00978,2026-02-01,Sur,Laura Gómez,Redes,Adaptador de red,4.0,65000,0.03,252200.0,43314.78,173259.12,78940.88,Transferencia
+V01157,2026-05-24,Sur,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.0,230000.0,182574.24,182574.24,47425.76,Tarjeta crédito
+V00083,2026-08-19,Centro,Julián Pérez,Accesorios,Diadema USB,3.0,125000,0.0,375000.0,84473.21,253419.63,121580.37,PSE
+V00877,2026-03-16,Sur,Camila Torres,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,200272.58,200272.58,119727.42,PSE
+V00367,2026-08-05, centro ,Andrés Ruiz,Computadores,Portátil Lenovo,2.0,2850000,0.0,5700000.0,2330248.3,4660496.6,1039503.4,Transferencia
+V00909,2026-09-21, Centro,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,770790.9,770790.9,344709.1,PSE
+V01448,2026-01-23,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,801472.55,801472.55,314027.45,Transferencia
+V00612,2026-06-25,Centro,Camila Torres,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,731195.74,2193587.22,1256412.78,Tarjeta crédito
+V00349,2026-02-12,Sur,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,825400.89,825400.89,290099.11,Tarjeta débito
+V01166,2026-11-04,Centro,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1975572.18,1975572.18,474427.82,Tarjeta crédito
+V01327,2026-04-15,Centro,Laura Gómez,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,931201.07,2793603.21,656396.79,Efectivo
+V00167,fecha pendiente,Norte,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.05,2707500.0,1798225.72,1798225.72,909274.28,Tarjeta débito
+V01421,2026-11-23,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,681615.27,681615.27,268984.73,Tarjeta débito
+V01385,2026-12-14,Norte,Camila Torres,Accesorios,Webcam HD,5.0,165000,0.05,783750.0,108073.42,540367.1,243382.9,Transferencia
+V00547,2026-07-06,Norte,Julián Pérez,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,91638.8,183277.6,66722.4,Tarjeta débito
+V00205,2026-12-03,Sur,Laura Gómez,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,65451.25,65451.25,29548.75,PSE
+V01142,2026-03-17,Norte,Natalia Rojas,Redes,Adaptador de red,2.0,65000,0.1,117000.0,48953.78,97907.56,19092.44,Transferencia
+V00710,2026-11-04,Sur,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,290433.78,290433.78,107266.22,Tarjeta débito
+V00606,2026-06-11,Norte,Camila Torres,Impresoras,Impresora láser,,1150000,0.1,1035000.0,831911.6,831911.6,203088.4,Tarjeta crédito
+V01326,2026-03-06,Sur,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,766122.99,766122.99,349377.01,PSE
+V00187,2026-07-05,Norte,Andrés Ruiz,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1696295.77,3392591.54,1262408.46,Tarjeta débito
+V00778,2026-11-30,Norte,Camila Torres,Computadores,PC Escritorio,2.0,2450000,0.03,4753000.0,1818137.93,3636275.86,1116724.14,Tarjeta crédito
+V01417,2026-11-13,Norte,Laura Gómez,Redes,Switch 8 puertos,2.0,185000,0.05,351500.0,127579.52,255159.04,96340.96,Efectivo
+V01238,2026-11-13,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,4.0,980000,0.0,3920000.0,792196.33,3168785.32,751214.68,Transferencia
+V00010,2026-04-23,Sur,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,871277.25,871277.25,163722.75,Efectivo
+V00011,2026-04-19,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,3.0,690000,0.03,2007900.0,464748.24,1394244.72,613655.28,Tarjeta crédito
+V01446,2026-11-29,Norte,Laura Gómez,Redes,Router WiFi,1.0,230000,0.0,230000.0,174723.73,174723.73,55276.27,Efectivo
+V01204,2026-07-19,Centro,Camila Torres,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,31399.18,62798.36,33201.64,PSE
+V00722,2026-11-23,Centro,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,841895.57,841895.57,308104.43,Tarjeta débito
+V00631,2026-07-20,Centro,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,492341.98,492341.98,287658.02,Transferencia
+V00924,2026-11-24,Sur,Camila Torres,Redes,Adaptador de red,1.0,65000,0.05,61750.0,45300.97,45300.97,16449.03,Efectivo
+V00747,2026-06-16,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,249392.5,249392.5,38607.5,Efectivo
+V01278,2026-03-30,Sur,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.1,85500.0,59510.26,59510.26,25989.74,Efectivo
+V00556,2026-05-16,Norte,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.03,92150.0,63303.25,63303.25,28846.75,Efectivo
+V00290,2026-08-02,Sur,Natalia Rojas,Accesorios,Mouse óptico,3.0,45000,0.0,135000.0,32961.47,98884.41,36115.59,Tarjeta débito
+V00729,2026-03-01,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,2.0,780000,0.03,1513200.0,512831.11,1025662.22,487537.78,Tarjeta crédito
+V00428,2026-01-18,Norte,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.03,63050.0,41258.22,41258.22,21791.78,Tarjeta crédito
+V00562,,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,,980000,0.0,1960000.0,737177.49,1474354.98,485645.02,Efectivo
+V00794,2026-04-01,Sur,Laura Gómez,Accesorios,Teclado inalámbrico,3.0,95000,0.0,285000.0,71208.06,213624.18,71375.82,Transferencia
+V00946,2026-05-15,Sur,Camila Torres,Impresoras,Impresora láser,2.0,1150000,0.03,2231000.0,778072.87,1556145.74,674854.26,PSE
+V01384,2026-02-15,Centro,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,795400.0,283672.43,567344.86,228055.14,Efectivo
+V00928,2026-08-04,Sur,Santiago Díaz,Computadores,Portátil Lenovo,2.0,2850000,0.05,5415000.0,1804829.32,3609658.64,1805341.36,PSE
+V00122,2026-02-16,Norte,Laura Gómez,Computadores,Portátil Lenovo,2.0,2850000,0.0,5700000.0,2335532.78,4671065.56,1028934.44,Efectivo
+V00657,2026-06-15,Sur,Andrés Ruiz,Accesorios,Webcam HD,2.0,165000,0.03,320100.0,129563.11,259126.22,60973.78,PSE
+V01067,2026-05-03,Norte,Santiago Díaz,Redes,Router WiFi,2.0,230000,0.03,446200.0,171300.32,342600.64,103599.36,Tarjeta crédito
+V00768,2026-01-19,Sur,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,779517.94,779517.94,370482.06,Tarjeta crédito
+V00152,2026-11-02,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,2.0,410000,0.1,738000.0,280865.21,561730.42,176269.58,Transferencia
+V01125,2026-04-14,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,496624.25,496624.25,193375.75,Tarjeta débito
+V00113,2026-09-05,Norte,Andrés Ruiz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,130073.14,130073.14,54926.86,Transferencia
+V00834,2026-05-22,Centro,Laura Gómez,Accesorios,Diadema USB,3.0,125000,0.05,356250.0,94505.67,283517.01,72732.99,Tarjeta crédito
+V01126,2026-08-16,Sur,Camila Torres,Redes,Router WiFi,1.0,230000,0.1,207000.0,170111.46,170111.46,36888.54,Tarjeta débito
+V00424,2026-06-27,Norte,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,1970240.12,1970240.12,819759.88,Efectivo
+V00873,2026-12-22,Centro,Santiago Díaz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,122927.24,122927.24,62072.76,Tarjeta débito
+V01178,2026-01-28,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,618673.45,618673.45,122326.55,Transferencia
+V00131,2026-12-04,Sur,Andrés Ruiz,Accesorios,Mouse óptico,2.0,45000,0.05,85500.0,30155.64,60311.28,25188.72,Efectivo
+V00462,2026-06-22,Norte,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,34384.69,34384.69,13615.31,Tarjeta crédito
+V00927,2026-07-31,Norte,Santiago Díaz,Computadores,Portátil HP,3.0,3100000,0.03,9021000.0,2214076.6,6642229.8,2378770.2,Transferencia
+V00851,2026-11-08,Sur,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,219287.45,219287.45,100712.55,PSE
+V00134,2026-06-01,Sur,Camila Torres,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,36606.46,36606.46,7043.54,Efectivo
+V00001,2026-03-13,Sur,Laura Gómez,Redes,Router WiFi,1.0,230000,0.0,230000.0,153865.03,153865.03,76134.97,PSE
+V01057,2026-12-04,Sur,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1942645.54,3885291.08,1014708.92,Transferencia
+V01167,2026-08-12,Centro,Andrés Ruiz,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,935237.04,1870474.08,$ 314.526,Tarjeta crédito
+V01393,2026-02-20,Norte,Camila Torres,Redes,Adaptador de red,1.0,65000,0.03,63050.0,52869.79,52869.79,10180.21,PSE
+V01159,2026-09-06,Norte,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1633443.74,1633443.74,743056.26,PSE
+V00700,05/08/2026,Norte,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,819109.85,1638219.7,661780.3,Efectivo
+V00995,2026-02-05,Centro,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.1,1404000.0,609374.51,1218749.02,185250.98,Tarjeta crédito
+V01364,2026-06-10,Norte,Santiago Díaz,Accesorios,Mouse óptico,3.0,45000,0.05,128250.0,32525.35,97576.05,$ 30.674,Transferencia
+V00943,2026-07-22,Sur,Camila Torres,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2109554.56,2109554.56,897445.44,Tarjeta débito
+V01263,2026-11-06,Centro,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,75916.14,75916.14,19083.86,Transferencia
+V00412,2026-04-23,Centro,Camila Torres,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,112822.96,112822.96,52177.04,Efectivo
+V00323,2026-07-04,Norte,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,893013.32,893013.32,222486.68,Transferencia
+V00002,2026-04-30,Sur,Natalia Rojas,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1564910.67,1564910.67,885089.33,Efectivo
+V01272,2026-03-13,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,477598.48,477598.48,212401.52,Tarjeta débito
+V00436,2026-07-15,Norte,Andrés Ruiz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1700800.06,1700800.06,749199.94,Transferencia
+V00453,2026-05-08,Centro,Julián Pérez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,251966.51,251966.51,68033.49,Efectivo
+V00039,2026-07-09,Norte,Andrés Ruiz,Accesorios,Mouse óptico,4.0,45000,0.0,180000.0,35813.43,143253.72,36746.28,Transferencia
+V00184,2026-06-20,Centro,Natalia Rojas,Redes,Adaptador de red,4.0,65000,0.05,247000.0,51652.64,206610.56,40389.44,Tarjeta débito
+V00880,2026-09-01,Norte,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1970033.82,1970033.82,479966.18,PSE
+V00218,2026-02-28,Centro,Santiago Díaz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,110537.18,110537.18,54462.82,Tarjeta débito
+V01346,2026-06-13,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,$ 980.000,0.0,980000.0,631571.51,631571.51,348428.49,tarjeta crédito
+V00855,2026-08-16,Sur,Julián Pérez,Accesorios,Diadema USB,4.0,125000,0.05,475000.0,79689.97,318759.88,156240.12,Transferencia
+V00307,2026-02-11,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,5.0,320000,0.0,1600000.0,217598.38,1087991.9,512008.1,Efectivo
+V00730,2026-05-02,Norte,Julián Pérez,Redes,Router WiFi,1.0,230000,0.0,230000.0,165464.5,165464.5,64535.5,Tarjeta crédito
+V00441,2026-08-18,Centro,Andrés Ruiz,Almacenamiento,Disco externo 2TB,5.0,$ 410.000,0.0,2050000.0,264063.11,1320315.55,729684.45,Tarjeta débito
+V00977,2026-07-24,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,257235.41,514470.82,305529.18,PSE
+V00550,2026-04-11,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,550798.99,1652396.97,417603.03,Efectivo
+V00314,2026-04-29,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,4.0,410000,0.0,1640000.0,262210.23,1048840.92,591159.08,PSE
+V01415,2026-11-27,Norte,Julián Pérez,Accesorios,Diadema USB,4.0,125000,0.0,500000.0,100404.0,401616.0,98384.0,Transferencia
+V00701,2026-08-20,Centro,Santiago Díaz,Redes,Adaptador de red,3.0,65000,0.03,189150.0,51088.62,153265.86,35884.14,PSE
+V00332,2026-12-03,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,3.0,410000,0.0,1230000.0,317254.23,951762.69,278237.31,Tarjeta débito
+V00037,2026-11-27,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,633252.14,633252.14,317347.86,Tarjeta crédito
+V00111,2026-06-09,Sur,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1866793.58,3733587.16,1166412.84,PSE
+V01068,2026-01-04,Norte,Laura Gómez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,145265.12,145265.12,39734.88,Efectivo
+V00889,2026-07-27,Norte,,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,122204.46,122204.46,26295.54,Tarjeta crédito
+V01104,2026-03-22,Norte,Santiago Díaz,Computadores,Portátil HP,2.0,3100000,0.0,$ 6.200.000,2070611.06,4141222.12,2058777.88,PSE
+V00916,2026-09-06,Centro,Laura Gómez,Accesorios,Mouse óptico,2.0,45000,0.0,90000.0,36574.08,73148.16,16851.84,Efectivo
+V01175,2026-01-27,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,524456.22,1573368.66,496631.34,Transferencia
+V00746,2026-06-28,Sur,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,111614.49,111614.49,53385.51,Tarjeta débito
+V00615,2026-02-22,Centro,Laura Gómez,Redes,Adaptador de red,2.0,65000,0.0,130000.0,42469.84,84939.68,45060.32,Transferencia
+V00776,2026-05-15,Centro,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,$ 780.000,0.1,702000.0,544451.0,544451.0,157549.0,Transferencia
+V00961,2026-02-17,Centro,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.03,2231000.0,858057.84,1716115.68,514884.32,Tarjeta crédito
+V00714,2026-04-01,Norte,Santiago Díaz,Redes,Adaptador de red,2.0,65000,0.05,123500.0,50535.0,101070.0,22430.0,PSE
+V00578,2026-06-07,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,657340.42,1314680.84,586519.16,Transferencia
+V01202,2026-04-24,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,799579.1,799579.1,151020.9,Efectivo
+V00434,2026-04-16,Centro,Santiago Díaz,Redes,Adaptador de red,2.0,65000,0.0,130000.0,41560.83,83121.66,46878.34,Tarjeta crédito
+V00164,2026-11-13,Centro,Santiago Díaz,Almacenamiento,Disco SSD 1TB,3.0,320000,0.0,960000.0,208474.23,$ 625.423,334577.31,Efectivo
+V00264,2026-11-25,Sur,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,277534.06,277534.06,132465.94,Transferencia
+V00232,2026-11-25,Norte,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,568710.09,568710.09,133289.91,Tarjeta débito
+V00303,2026-12-04,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,2.0,410000,0.05,779000.0,329045.62,658091.24,120908.76,Efectivo
+V01052,2026-06-21,Norte,Andrés Ruiz,Impresoras,Impresora láser,3.0,1150000,0.05,3277500.0,896360.81,2689082.43,588417.57,Efectivo
+V01022,2026-04-16,Centro,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,43874.51,43874.51,21125.49,PSE
+V00176,2026-11-16,Norte,Santiago Díaz,Impresoras,Impresora láser,,1150000,0.05,2185000.0,860888.12,1721776.24,463223.76,Tarjeta crédito
+V01109,2026-12-03,Centro,Santiago Díaz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,105024.1,105024.1,59975.9,Transferencia
+V00150,2026-09-03,Norte,Julián Pérez,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,104307.24,208614.48,121385.52,Efectivo
+V01408,2026-03-29,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,518530.22,518530.22,102469.78,PSE
+V01029,2026-07-28,Sur,Andrés Ruiz,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,118277.66,236555.32,93444.68,Efectivo
+V00072,2026-08-25,Centro,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,289346.25,289346.25,79653.75,Tarjeta crédito
+V00169,2026-07-01,Centro,Julián Pérez,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,322535.04,322535.04,66964.96,Efectivo
+V00456,2026-12-19,Centro,Camila Torres,Accesorios,Mouse óptico,3.0,45000,0.0,135000.0,34640.65,103921.95,31078.05,Efectivo
+V00090,2026-10-29,Sur,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.1,207000.0,164873.14,164873.14,42126.86,Tarjeta crédito
+V00118,2026-11-30,Centro,Julián Pérez,Redes,Switch 8 puertos,1.0,185000,0.1,166500.0,144018.57,144018.57,22481.43,Efectivo
+V00488,2026-11-26,Centro,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,256305.88,512611.76,127388.24,
+V00322,2026-09-10,Centro,Laura Gómez,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,125841.86,125841.86,59158.14,Tarjeta débito
+V01372,2026-01-19,Sur,Camila Torres,Redes,Router WiFi,4.0,230000,0.0,920000.0,147898.64,591594.56,328405.44,Tarjeta débito
+V00460,2026-08-27,Norte,Santiago Díaz,Impresoras,Impresora láser,3.0,$ 1.150.000,0.03,3346500.0,770959.7,2312879.1,1033620.9,PSE
+V01433,2026-02-06,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,282559.34,565118.68,254881.32,PSE
+V01066,2026-01-22,Norte,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,$ 30.767,30766.54,17233.46,Efectivo
+V01128,2026-12-07,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,713305.1,713305.1,266694.9,Tarjeta débito
+V00242,16/11/2026,Sur,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,902821.6,1805643.2,494356.8,Efectivo
+V00699,2026-01-26,Centro,Camila Torres,Redes,Router WiFi,2.0,230000,0.05,437000.0,177797.35,355594.7,81405.3,Transferencia
+V00971,2026-11-12,Norte,Santiago Díaz,Redes,Adaptador de red,2.0,65000,0.03,126100.0,44236.4,88472.8,37627.2,Transferencia
+V00914,2026-05-06,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,645215.54,645215.54,334784.46,Transferencia
+V01053,2026-09-24,Centro,Laura Gómez,Impresoras,Impresora multifuncional,4.0,780000,0.0,3120000.0,611774.87,2447099.48,672900.52,PSE
+V00703,2026-08-21,Centro,Camila Torres,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,2277603.1,2277603.1,287396.9,Tarjeta crédito
+V01106,2026-06-16,Norte,Julián Pérez,Accesorios,Teclado inalámbrico,2.0,95000,0.05,180500.0,73464.24,146928.48,33571.52,Tarjeta débito
+V00585,2026-12-12,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,304645.58,304645.58,105354.42,Tarjeta débito
+V00693,2026-07-18,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,643659.39,1287318.78,672681.22,TRANSFERENCIA 
+V00271,2026-08-21,Sur,Natalia Rojas,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,32203.64,32203.64,12796.36,
+V00112,2026-03-02,Sur,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,555585.87,555585.87,224414.13,Transferencia
+V00596,2026-05-08,Sur,Camila Torres,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,459430.64,1378291.92,691708.08,Tarjeta débito
+V00786,2026-05-13,Norte,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,77823.21,77823.21,17176.79,Transferencia
+V00517,2026-01-28,Sur,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,543015.77,543015.77,236984.23,Tarjeta débito
+V00227,2026-09-23,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,542531.93,542531.93,147468.07,Tarjeta débito
+V00497,2026-02-18,Norte,Santiago Díaz,Redes,Switch 8 puertos,1.0,185000,0.1,166500.0,140621.47,140621.47,25878.53,Tarjeta débito
+V00842,2026-06-06,Centro,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,919604.84,919604.84,230395.16,Tarjeta débito
+V00499,2026-03-26,Centro,Julián Pérez,Redes,Router WiFi,1.0,230000,0.03,223100.0,181786.07,181786.07,41313.93,Tarjeta crédito
+V00221,2026-06-13,Sur,Camila Torres,Redes,Switch 8 puertos,5.0,185000,0.1,832500.0,150499.77,752498.85,80001.15,Efectivo
+V01237,2026-01-22,Sur,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,2110046.02,2110046.02,454953.98,Tarjeta débito
+V00196,2026-07-22,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,3.0,980000,0.0,2940000.0,688919.79,2066759.37,873240.63,Tarjeta débito
+V00337,2026-06-28,Norte,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,90527.87,90527.87,34472.13,Transferencia
+V00878,2026-11-10,Centro,Natalia Rojas,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,97020.05,97020.05,21729.95,PSE
+V00921,2026-10-29,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,4.0,690000,0.03,2677200.0,484155.83,1936623.32,740576.68,PSE
+V01050,2026-01-13,Sur,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2467661.04,2467661.04,632338.96,Transferencia
+V01118,2026-01-08,Norte,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1951319.66,1951319.66,898680.34,Tarjeta crédito
+V01003,2026-09-17,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,215024.41,430048.82,209951.18,Efectivo
+V01028,2026-07-17,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,315895.98,315895.98,73604.02,Efectivo
+V00138,2026-11-22,Norte,Santiago Díaz,Almacenamiento,Memoria USB 64GB,3.0,48000,0.0,144000.0,35977.46,107932.38,36067.62,Tarjeta crédito
+V00313,2026-03-13,Sur,Santiago Díaz,Monitores,Monitor 27 pulgadas,2.0,980000,0.05,1862000.0,672619.05,1345238.1,516761.9,Efectivo
+V00529,2026-10-15,Sur,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,90762.47,90762.47,27987.53,Efectivo
+V00508,2026-11-21,Sur,Natalia Rojas,Redes,Switch 8 puertos,1.0,185000,0.03,179450.0,116420.51,116420.51,63029.49,Efectivo
+V01014,2026-08-04,Centro,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,605871.63,1211743.26,348256.74,Tarjeta crédito
+V00394,2026-06-07,Centro,Andrés Ruiz,Accesorios,Teclado inalámbrico,2.0,95000,0.03,184300.0,75031.11,150062.22,34237.78,PSE
+V00383,2026-05-13,Centro,Camila Torres,Redes,Router WiFi,1.0,230000,0.0,230000.0,166658.25,166658.25,63341.75,Tarjeta débito
+V00222,2026-12-25,Sur,Andrés Ruiz,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,324011.69,324011.69,85988.31,Tarjeta crédito
+V00757,2026-05-25,Centro,Andrés Ruiz,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1572752.18,3145504.36,1754495.64,Transferencia
+V00410,2026-11-26,Sur,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2005963.85,2005963.85,844036.15,PSE
+V00678,2026-12-23,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,527906.11,527906.11,252093.89,Efectivo
+V00953,2026-07-11,Sur,Laura Gómez,Accesorios,Teclado inalámbrico,1.0,95000,0.1,85500.0,61217.83,61217.83,24282.17,Tarjeta crédito
+V01010,2026-09-06,Sur,Julián Pérez,Redes,Switch 8 puertos,3.0,185000,0.0,555000.0,133414.08,400242.24,154757.76,Tarjeta débito
+V00329,2026-03-13,Sur,Camila Torres,Accesorios,Teclado inalámbrico,3.0,95000,0.03,276450.0,71686.58,215059.74,61390.26,Tarjeta débito
+V00013,2026-07-24,Norte,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.03,93120.0,38379.1,76758.2,16361.8,Tarjeta débito
+V00086,2026-05-04,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,495223.74,495223.74,174076.26,Transferencia
+V00084,2026-06-16,Centro,Julián Pérez,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,294733.13,294733.13,115266.87,Tarjeta débito
+V00207,2026-08-23,Centro,Camila Torres,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,117034.72,234069.44,135930.56,Tarjeta débito
+V00104,2026-12-12,Sur,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,734005.18,1468010.36,831989.64,Efectivo
+V00859,2026-07-15,Norte,Natalia Rojas,Redes,Adaptador de red,2.0,65000,0.0,130000.0,42890.35,85780.7,44219.3, efectivo
+V00310,2026-09-01,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,3.0,690000,0.1,1863000.0,550282.49,1650847.47,212152.53,Efectivo
+V01261,,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,518837.97,518837.97,261162.03,Efectivo
+V00735,2026-01-24,NORTE,Natalia Rojas,Redes,Adaptador de red,3.0,65000,0.0,195000.0,46369.39,139108.17,55891.83,Tarjeta crédito
+V01290,2026-09-14,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,564891.49,1129782.98,250217.02,PSE
+V00181,2026-08-13,Sur,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.1,207000.0,162736.88,162736.88,44263.12,PSE
+V00804,2026-08-01,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,635282.41,635282.41,344717.59,Tarjeta crédito
+V00695,2026-08-13,Sur,Julián Pérez,Redes,Adaptador de red,5.0,65000,0.0,325000.0,41159.77,205798.85,119201.15,Tarjeta crédito
+V01382,2026-05-19,Sur,Natalia Rojas,Almacenamiento,Disco externo 2TB,3.0,410000,0.05,1168500.0,293917.1,881751.3,286748.7,Efectivo
+V01424,2026-02-06,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,506224.71,506224.71,163075.29,PSE
+V00498,2026-10-13,Sur,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.1,2070000.0,$ 801.522,1603043.24,466956.76,Efectivo
+V00317,2026-11-21,Centro,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,480240.0,480240.0,209760.0,Transferencia
+V00142,2026-05-01,Norte,Laura Gómez,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1736900.97,1736900.97,639599.03,Tarjeta crédito
+V00985,2026-07-02,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,5.0,690000,0.0,3450000.0,549365.04,2746825.2,703174.8,Tarjeta débito
+V01435,2026-04-27,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.03,620800.0,228965.93,457931.86,162868.14,Efectivo
+V00328,2026-08-25,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.05,1311000.0,431514.42,863028.84,447971.16,Transferencia
+V01443,2026-05-17,Norte,Santiago Díaz,Accesorios,Diadema USB,3.0,125000,0.0,375000.0,90671.1,272013.3,102986.7,PSE
+V00661,2026-08-24,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,4.0,410000,0.0,1640000.0,261931.54,1047726.16,592273.84,Tarjeta débito
+V00347,2026-04-06,Norte,Julián Pérez,Impresoras,Impresora multifuncional,2.0,780000,0.03,1513200.0,528658.22,1057316.44,455883.56,PSE
+V00829,2026-11-10,Sur,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,243075.52,243075.52,76924.48,Tarjeta débito
+V00928,2026-08-04,Sur,Santiago Díaz,Computadores,Portátil Lenovo,2.0,2850000,0.05,5415000.0,1804829.32,3609658.64,1805341.36,PSE
+V00211,2026-02-12,Sur,Julián Pérez,Redes,Switch 8 puertos,1.0,185000,0.05,175750.0,124568.67,124568.67,51181.33,Efectivo
+V00568,2026-01-09,Centro,Natalia Rojas,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,206861.64,206861.64,103538.36,PSE
+V00143,2026-03-04,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,276822.28,276822.28,120877.72,Tarjeta débito
+V00515,2026-12-22,Sur,Camila Torres,Redes,Adaptador de red,4.0,65000,0.0,260000.0,46850.61,187402.44,72597.56,Efectivo
+V00865,2026-03-25,Centro,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,634157.49,634157.49,247842.51,Tarjeta crédito
+V00892,2026-02-09,Sur,Natalia Rojas,Redes,Switch 8 puertos,1.0,185000,0.05,175750.0,137759.61,137759.61,37990.39,Transferencia
+V00815,2026-02-26,Norte,Andrés Ruiz,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,519489.86,1038979.72,521020.28,Efectivo
+V01098,2026-07-19,Centro,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.03,2764500.0,2190591.37,2190591.37,573908.63,Tarjeta débito
+V00564,2026-10-21,Centro,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,433208.34,433208.34,222291.66,Tarjeta débito
+V01047,2026-08-07,Sur,Santiago Díaz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.03,93120.0,29778.77,59557.54,33562.46,Efectivo
+V00372,2026-11-27,Centro,Andrés Ruiz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,110476.95,110476.95,54523.05,PSE
+V01012,2026-07-29,Centro,Laura Gómez,Almacenamiento,Memoria USB 64GB,4.0,48000,0.0,192000.0,35535.36,142141.44,49858.56,Tarjeta crédito
+V00891,2026-01-14,Centro,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1763086.11,1763086.11,686913.89,PSE
+V01197,2026-02-12,Norte,Santiago Díaz,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,87501.48,87501.48,37498.52,Transferencia
+V00684,2026-07-21,Sur,Andrés Ruiz,Computadores,PC Escritorio,4.0,2450000,0.0,9800000.0,1593337.01,6373348.04,3426651.96,Efectivo
+V00633,2026-02-18,Sur,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,758811.37,758811.37,391188.63,Tarjeta débito
+V00195,2026-09-20,Centro,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2091130.61,2091130.61,1008869.39,Efectivo
+V00514,2026-12-18,Norte,Santiago Díaz,,Router WiFi,1.0,230000,0.05,218500.0,175461.69,175461.69,43038.31,Tarjeta débito
+V00210,2026-07-17,Norte,Andrés Ruiz,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2382850.78,2382850.78,624149.22,Transferencia
+V01001,2026-06-09,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,296157.07,296157.07,113842.93,Tarjeta débito
+V00636,2026-06-16,Centro,Andrés Ruiz,Redes,Router WiFi,4.0,230000,0.0,920000.0,171713.81,686855.24,233144.76,Tarjeta crédito
+V00088,2026-10-09,Norte,Camila Torres,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,116341.63,232683.26,97316.74,Transferencia
+V01146,2026-02-25,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,38106.41,76212.82,10187.18,Tarjeta crédito
+V00910,2026-10-23,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.05,1311000.0,546853.95,1093707.9,217292.1,Transferencia
+V00191,2026-11-09,Norte,Santiago Díaz,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,936005.38,1872010.76,427989.24,Transferencia
+V00179,2026-01-22,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,301787.01,301787.01,95912.99,Tarjeta débito
+V00557,2026-08-21,Centro,Laura Gómez,Redes,Router WiFi,1.0,230000,0.0,230000.0,160452.28,160452.28,69547.72,Tarjeta crédito
+V01416,2026-12-04,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,330247.8,330247.8,38752.2,Tarjeta débito
+V01387,2026-06-27,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,234666.4,234666.4,75733.6,Efectivo
+V01085,2026-12-16,Norte,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,656604.63,656604.63,323395.37,PSE
+V00745,2026-01-16,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,696443.48,1392886.96,567113.04,Efectivo
+V01081,2026-11-15,Norte,Julián Pérez,Impresoras,Impresora láser,1.0,1150000,0.0,$ 1.150.000,820008.22,820008.22,329991.78,Transferencia
+V00512,2026-06-25,Norte,Julián Pérez,Almacenamiento,Disco externo 2TB,,410000,0.0,820000.0,286825.34,573650.68,246349.32,Tarjeta débito
+V01219,2026-09-07,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,484479.23,484479.23,205520.77,Tarjeta crédito
+V00472,2026-02-11,Norte,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,511735.66,511735.66,$ 190.264,Tarjeta débito
+V00399,2026-03-11,Sur,Laura Gómez,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,133437.3,133437.3,31562.7,Tarjeta débito
+V00036,2026-10-17,sur ,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.03,1338600.0,518517.5,1037035.0,301565.0,Tarjeta crédito
+V00206,2026-11-26,Centro,Santiago Díaz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,134902.51,134902.51,50097.49,Transferencia
+V00609,2026-11-07,Centro,Natalia Rojas,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,75380.0,75380.0,19620.0,PSE
+V01262,2026-05-25,Norte,Laura Gómez,Impresoras,Impresora multifuncional,5.0,780000,0.0,3900000.0,499470.86,2497354.3,1402645.7,PSE
+V01089,2026-12-24,Norte,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,67047.07,67047.07,27952.93,Transferencia
+V00430,2026-12-27,Centro,Julián Pérez,Computadores,Portátil HP,2.0,3100000,0.05,5890000.0,2475800.23,4951600.46,938399.54,Tarjeta débito
+V01209,2026-02-09,Sur,Andrés Ruiz,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,123244.33,246488.66,83511.34,Efectivo
+V00229,2026-02-17,Sur,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,728027.94,728027.94,251972.06,Tarjeta débito
+V01004,2026-08-21,Norte,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.05,218500.0,176495.5,176495.5,42004.5,PSE
+V01030,2026-03-06,Norte,Natalia Rojas,Accesorios,Teclado inalámbrico,1.0,95000,0.05,90250.0,71279.47,71279.47,18970.53,Transferencia
+V01428,2026-07-03,Centro,Andrés Ruiz,Monitores,Monitor 27 pulgadas,4.0,980000,0.0,3920000.0,684123.58,2736494.32,1183505.68,Tarjeta crédito
+V01146,2026-02-25,Sur,Natalia Rojas,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,38106.41,76212.82,10187.18,Tarjeta crédito
+V00728,2026-03-18,Norte,Laura Gómez,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,117149.88,234299.76,135700.24,Tarjeta crédito
+V00319,2026-09-20,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,504663.93,504663.93,164636.07,Efectivo
+V00630,2026-08-04,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,457771.96,457771.96,211528.04,Tarjeta crédito
+V00926,2026-11-20,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,787114.6,787114.6,192885.4,Transferencia
+V00894,2026-03-02,Norte,Julián Pérez,Almacenamiento,Disco SSD 1TB,4.0,320000,0.0,1280000.0,261805.54,1047222.16,232777.84,Tarjeta crédito
+V01020,2026-10-14,Centro,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.1,58500.0,41909.16,41909.16,16590.84,PSE
+V01353,2026-08-01,Sur,Camila Torres,Redes,Router WiFi,1.0,230000,0.0,230000.0,180773.11,180773.11,49226.89,Tarjeta crédito
+V00035,2026-05-01,Norte,Laura Gómez,COMPUTADORES,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2151871.16,2151871.16,698128.84,PSE
+V00076,2026-08-27,NORTE,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.05,1862000.0,793360.38,1586720.76,275279.24,Tarjeta crédito
+V00174,2026-11-27,Centro,Andrés Ruiz,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,282990.18,282990.18,127009.82,Efectivo
+V01076,2026-12-06,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,761394.38,761394.38,218605.62,Tarjeta débito
+V01293,2026-09-12,Centro,Laura Gómez,Almacenamiento,Disco SSD 1TB,4.0,320000,0.05,1216000.0,238578.54,954314.16,261685.84,Tarjeta débito
+V01301,2026-04-03,Sur,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.03,2231000.0,738097.38,1476194.76,754805.24,Transferencia
+V01394,2026-10-24,Centro,Santiago Díaz,Accesorios,Mouse óptico,2.0,45000,0.1,81000.0,35783.39,71566.78,9433.22,Tarjeta débito
+V00748,2026-05-05,Sur,Andrés Ruiz,Accesorios,Webcam HD,1.0,165000,0.03,160050.0,110172.98,110172.98,49877.02,Transferencia
+V01356,2026-06-15,Sur,Santiago Díaz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1846078.62,1846078.62,1003921.38,Transferencia
+V00509,2026-09-13,Centro,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,743966.28,1487932.56,697067.44,Efectivo
+V00711,2026-04-17,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,2.0,48000,0.05,91200.0,37633.17,75266.34,15933.66,Tarjeta débito
+V00608,2026-07-04,Sur,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.0,230000.0,154549.38,154549.38,75450.62,Tarjeta crédito
+V00388,2026-08-03,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.1,1242000.0,530011.88,1060023.76,181976.24,Tarjeta débito
+V01432,2026-02-01,Centro,Julián Pérez,Redes,Switch 8 puertos,4.0,185000,0.1,666000.0,148455.82,593823.28,72176.72,Efectivo
+V00752,2026-07-14,Norte,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.05,608000.0,247765.98,495531.96,112468.04,Efectivo
+V00912,2026-08-11,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,533443.15,$ 533.443,87556.85,Efectivo
+V00149,2026-04-24,Sur,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,816961.25,816961.25,333038.75,PSE
+V00754,2026-04-16,Sur,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.05,1092500.0,815846.75,815846.75,276653.25,Tarjeta crédito
+V00403,2026-07-27,Norte,Natalia Rojas,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1534230.23,1534230.23,915769.77,PSE
+V00341,2026-08-08,Norte,Laura Gómez,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,553733.7,1107467.4,452532.6,Tarjeta débito
+V01208,2026-04-28,Norte,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.03,46560.0,34757.71,34757.71,11802.29,Efectivo
+V00988,2026-08-13,Norte,Laura Gómez,Redes,Adaptador de red,2.0,65000,0.0,130000.0,49483.26,98966.52,31033.48,Efectivo
+V00201,2026-09-13,Sur,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.0,65000.0,51176.94,51176.94,13823.06,Efectivo
+V00733,2026-09-22,Sur,Andrés Ruiz,Accesorios,Mouse óptico,2.0,45000,0.0,90000.0,35299.25,70598.5,19401.5,Tarjeta débito
+V00541,2026-10-12,Centro,Laura Gómez,Accesorios,Diadema USB,4.0,125000,0.0,500000.0,91338.1,365352.4,134647.6,Efectivo
+V00692,2026-01-14,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,,410000,0.0,410000.0,273134.81,273134.81,136865.19,Transferencia
+V00610,2026-12-11,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,44916.42,44916.42,20083.58,Transferencia
+V01444,2026-11-15,Norte,Camila Torres,Almacenamiento,Disco SSD 1TB,1.0,320000,0.03,310400.0,243552.11,243552.11,66847.89,Efectivo
+V00956,2026-01-29, Centro,Laura Gómez,Monitores,Monitor 24 pulgadas,3.0,690000,0.1,1863000.0,466847.65,1400542.95,462457.05,PSE
+V00281,2026-01-02,Centro,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,799429.98,799429.98,82570.02,Transferencia
+V00411,2026-09-06,Norte,Natalia Rojas,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,2219404.35,4438808.7,1761191.3,PSE
+V01154,2026-08-31,Norte,Natalia Rojas,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,2499919.6,4999839.2,1200160.8,Transferencia
+V01255,2026-07-13,Norte,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,48142.82,48142.82,16857.18,Efectivo
+V01147,2026-06-07,Centro,Andrés Ruiz,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,685602.16,1371204.32,392795.68,Transferencia
+V00688,2026-10-17,Centro,Camila Torres,Monitores,Monitor 27 pulgadas,5.0,980000,0.0,4900000.0,736221.42,3681107.1,1218892.9,Efectivo
+V00336,2026-02-13,Centro,Santiago Díaz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,66803.53,66803.53,28196.47,Tarjeta débito
+V00643,fecha pendiente,Centro,Laura Gómez,Redes,Switch 8 puertos,1.0,185000,0.05,175750.0,148535.54,148535.54,27214.46,PSE
+V00315,2026-05-20,Norte,Julián Pérez,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,256629.3,256629.3,153370.7,Tarjeta débito
+V00783,2026-11-06,Centro,Julián Pérez,Redes,Router WiFi,2.0,230000,0.0,460000.0,146573.77,293147.54,166852.46,PSE
+V01336,2026-03-04,Centro,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,523302.16,523302.16,178697.84,Efectivo
+V01402,2026-12-12,Sur,Santiago Díaz,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,883308.78,2649926.34,800073.66,Efectivo
+V01399,2026-10-17,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,298748.1,298748.1,90751.9,Transferencia
+V00093,2026-04-05,Centro,Camila Torres,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1734829.71,1734829.71,641670.29,Transferencia
+V00835,2026-08-29,Sur,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.05,156750.0,129675.47,129675.47,$ 27.075,PSE
+V00593,2026-12-25,Norte,Andrés Ruiz,Accesorios,Webcam HD,4.0,165000,0.05,627000.0,119976.51,479906.04,147093.96,Tarjeta crédito
+V01431,2026-01-31,Centro,Andrés Ruiz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,131604.93,131604.93,33395.07,PSE
+V00395,2026-03-14,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,798221.61,798221.61,181778.39,Efectivo
+V01266,2026-07-19,Norte,Santiago Díaz,Computadores,Portátil Lenovo,2.0,2850000,0.0,5700000.0,1949545.92,3899091.84,1800908.16,Transferencia
+V01070,2026-05-15,Sur,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1866263.57,1866263.57,983736.43,Tarjeta crédito
+V00576,2026-10-02,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,658815.37,1317630.74,642369.26,Tarjeta crédito
+V00574,2026-01-04,Sur,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,884038.51,884038.51,150961.49,Efectivo
+V01352,2026-10-01,Sur,Laura Gómez,Accesorios,Mouse óptico,3.0,45000,0.03,130950.0,28233.07,84699.21,46250.79,Tarjeta crédito
+V00736,2026-06-14,Centro,Andrés Ruiz,Computadores,PC Escritorio,2.0,2450000,0.1,4410000.0,1956146.44,3912292.88,497707.12,Tarjeta crédito
+V01307,2026-08-08,NORTE,Camila Torres,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,118120.33,118120.33,66879.67,Tarjeta débito
+V00280,2026-03-10,Sur,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,914147.36,914147.36,120852.64,Efectivo
+V00338,2026-02-28,Centro,Camila Torres,Redes,Adaptador de red,1.0,65000,0.0,65000.0,44203.43,44203.43,20796.57,Efectivo
+V00228,2026-09-23,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,4.0,980000,0.0,3920000.0,675420.52,2701682.08,1218317.92,Tarjeta crédito
+V00009,2026-10-01,Sur,Andrés Ruiz,Redes,Adaptador de red,2.0,65000,0.05,123500.0,48554.72,97109.44,26390.56,Tarjeta débito
+V01110,2026-01-10,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,3.0,980000,0.0,2940000.0,641035.46,1923106.38,1016893.62,Tarjeta débito
+V01267,2026-02-16,Norte,Andrés Ruiz,Computadores,Portátil Lenovo,2.0,2850000,0.1,5130000.0,1925731.4,3851462.8,1278537.2,Tarjeta débito
+V01275,2026-07-07,Centro,Laura Gómez,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,1940715.15,5822145.45,3477854.55,Tarjeta débito
+V00069,2026-01-04,Norte,Camila Torres,Redes,Router WiFi,3.0,230000,0.05,655500.0,160097.53,480292.59,175207.41,Transferencia
+V01341,2026-04-16,Sur,Julián Pérez,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1671676.71,3343353.42,1311646.58,Transferencia
+V01121,2026-11-20,Sur,Julián Pérez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,236791.5,236791.5,83208.5,Tarjeta débito
+V01269,2026-10-01,Norte,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,496400.12,496400.12,159099.88,PSE
+V01168,2026-10-31,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2132947.47,2132947.47,967052.53,Efectivo
+V00025,2026-10-04,Centro,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.1,2205000.0,1756853.1,1756853.1,448146.9,PSE
+V00634,2026-03-23,Sur,Santiago Díaz,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,928329.51,1856659.02,443340.98,Efectivo
+V00471,2026-04-13,Norte,Julián Pérez,Impresoras,Impresora multifuncional,3.0,780000,0.0,2340000.0,505028.98,1515086.94,$ 824.913,PSE
+V00558,2026-05-15,Sur,Natalia Rojas,Computadores,PC Escritorio,4.0,2450000,0.1,8820000.0,1925527.11,7702108.44,1117891.56,PSE
+V00294,2026-12-23,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,2.0,690000,0.03,1338600.0,553992.9,1107985.8,230614.2,Tarjeta débito
+V00773,2026-11-01,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,561293.7,561293.7,128706.3,Transferencia
+V01389,2026-01-21,Centro,,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,102814.55,102814.55,62185.45,PSE
+V01023,2026-10-29,Centro,Julián Pérez,Impresoras,Impresora multifuncional,3.0,780000,0.05,2223000.0,533587.26,1600761.78,622238.22,Efectivo
+V00121,2026-09-07,Sur,Laura Gómez,Accesorios,Webcam HD,4.0,165000,0.1,594000.0,126017.68,504070.72,89929.28,PSE
+V00906,2026-10-21,Norte,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,217428.5,217428.5,102571.5,PSE
+V00511,2026-06-14,Sur,Julián Pérez,Redes,Router WiFi,1.0,230000,0.1,207000.0,170225.12,170225.12,36774.88,Transferencia
+V00180,2026-06-25,Sur,Laura Gómez,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,117167.26,117167.26,47832.74,PSE
+V01094,2026-11-24,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.05,931000.0,796139.88,796139.88,134860.12,Tarjeta débito
+V00816,2026-02-07,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,3.0,980000,0.03,2851800.0,782307.57,2346922.71,504877.29,Transferencia
+V01419,2026-07-16,Norte,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,528286.52,528286.52,161713.48,Efectivo
+V00864,2026-05-13,Centro,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.1,207000.0,169062.13,169062.13,37937.87,Efectivo
+V01083,2026-05-31,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,784289.27,1568578.54,391421.46,PSE
+V01285,2026-02-13,Sur,Natalia Rojas,Almacenamiento,Disco SSD 1TB,2.0,320000,0.0,640000.0,213781.45,427562.9,212437.1,Efectivo
+V00381,2026-03-01,Norte,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.0,230000.0,185132.88,185132.88,44867.12,PSE
+V00605,2026-03-18,Norte,Laura Gómez,Almacenamiento,Memoria USB 64GB,3.0,48000,0.0,144000.0,31160.1,93480.3,50519.7,Tarjeta débito
+V01203,2026-06-28,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,626325.95,1252651.9,648548.1,Tarjeta crédito
+V01294,2026-06-01,Centro,Laura Gómez,Accesorios,Teclado inalámbrico,1.0,95000,0.03,92150.0,64860.66,64860.66,27289.34,Tarjeta crédito
+V00551,,Sur,Julián Pérez,Redes,Router WiFi,3.0,230000,0.05,655500.0,171654.82,514964.46,140535.54,PSE
+V00252,2026-06-10,Centro,Julián Pérez,Almacenamiento,Memoria USB 64GB,5.0,48000,0.03,232800.0,34804.58,174022.9,58777.1,PSE
+V01362,2026-12-22,Centro,Laura Gómez,Accesorios,Mouse óptico,2.0,45000,0.1,81000.0,35602.77,71205.54,9794.46,Transferencia
+V00213,2026-01-22,Sur,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,793855.81,793855.81,321644.19,PSE
+V01254,2026-08-21,Sur,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,550117.62,550117.62,229882.38,tarjeta crédito
+V00331,2026-01-19,Norte,Santiago Díaz,Almacenamiento,Disco externo 2TB,4.0,410000,0.1,1476000.0,288500.66,1154002.64,321997.36,PSE
+V00433,2026-01-02,Norte,Laura Gómez,Almacenamiento,Disco externo 2TB,3.0,410000,0.0,1230000.0,258669.4,776008.2,453991.8,Tarjeta crédito
+V00277,2026-08-05,Norte,Santiago Díaz,Accesorios,Teclado inalámbrico,2.0,95000,0.05,180500.0,60287.56,120575.12,59924.88,Efectivo
+V01306,2026-08-20,Norte,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,468970.48,468970.48,221029.52,Tarjeta débito
+V00292,2026-11-05,Centro,Laura Gómez,Redes,Router WiFi,1.0,230000,0.03,223100.0,173588.91,173588.91,49511.09,Tarjeta débito
+V00902,2026-08-05,Sur,Natalia Rojas,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1841306.22,1841306.22,535193.78,Transferencia
+V00449,2026-09-09,Sur,Santiago Díaz,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,64808.04,64808.04,30191.96,Efectivo
+V01233,2026-04-19,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,530576.15,530576.15,90423.85,Tarjeta crédito
+V01277,2026-06-22,Norte,Santiago Díaz,Redes,Adaptador de red,2.0,65000,0.0,130000.0,46412.4,92824.8,37175.2,Efectivo
+V00304,fecha pendiente,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,297612.25,297612.25,112387.75,Efectivo
+V01258,2026-06-07,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.03,1901200.0,767431.12,1534862.24,366337.76,Tarjeta débito
+V01373,2026-12-25,Sur,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1951474.14,1951474.14,498525.86,Transferencia
+V00941,2026-02-07,Centro,Natalia Rojas,Redes,Switch 8 puertos,2.0,185000,0.1,333000.0,136796.25,273592.5,59407.5,Efectivo
+V00068,2026-04-16,Norte,Julián Pérez,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,808628.07,808628.07,306871.93,PSE
+V00020,2026-02-13,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,558479.02,558479.02,97020.98,Efectivo
+V00325,2026-11-30,Sur,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,900559.36,900559.36,214940.64,Tarjeta crédito
+V01366,2026-05-23,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,269612.18,269612.18,128087.82,Tarjeta crédito
+V00055,2026-06-03,Sur,Camila Torres,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,36669.64,73339.28,22660.72,Transferencia
+V00964,2026-10-19,Centro,Natalia Rojas,Redes,Switch 8 puertos,3.0,185000,0.05,527250.0,130526.08,391578.24,135671.76,Efectivo
+V00932,2026-12-18,Sur,Camila Torres,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,772956.37,2318869.11,1131130.89,Tarjeta crédito
+V01377,2026-12-08,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,3.0,980000,0.0,2940000.0,796199.63,2388598.89,551401.11,Tarjeta crédito
+V00151,2026-03-17,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,787085.72,787085.72,362914.28,Tarjeta crédito
+V01220,2026-04-04,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,679041.16,679041.16,300958.84,Efectivo
+V01122,2026-12-08,Norte,Laura Gómez,Accesorios,Mouse óptico,2.0,45000,0.1,81000.0,30761.7,61523.4,19476.6,Tarjeta crédito
+V01229,2026-07-25,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,2.0,410000,0.0,820000.0,264077.82,528155.64,291844.36,Tarjeta débito
+V01131,2026-08-28,Norte,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,225679.35,225679.35,94320.65,Tarjeta débito
+V00744,2026-11-12,Norte,Camila Torres,Impresoras,Impresora multifuncional,4.0,780000,0.0,3120000.0,617931.02,2471724.08,648275.92, efectivo
+V00750,2026-10-21,Norte,Laura Gómez,Redes,Router WiFi,1.0,230000,0.1,207000.0,146183.14,146183.14,60816.86,PSE
+V00756,2026-02-01,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,324105.42,324105.42,85894.58,Efectivo
+V01049,2026-08-04,Sur,Julián Pérez,Accesorios,Teclado inalámbrico,3.0,95000,0.0,285000.0,59792.33,179376.99,105623.01,Tarjeta crédito
+V00812,2026-07-06,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,435255.81,870511.62,509488.38,Transferencia
+V00662,2026-06-03,Centro,Natalia Rojas,Accesorios,Diadema USB,3.0,125000,0.0,375000.0,83324.85,249974.55,125025.45,Transferencia
+V01344,2026-11-27,Sur,Camila Torres,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,35557.27,71114.54,24885.46,Transferencia
+V01107,2026-11-24,Sur,Santiago Díaz,Accesorios,Mouse óptico,1.0,45000,0.03,43650.0,28140.46,28140.46,15509.54,Transferencia
+V00256,2026-03-16,Norte,Laura Gómez,Redes,Adaptador de red,1.0,65000,0.03,63050.0,50938.91,50938.91,12111.09,Tarjeta crédito
+V00935,2026-05-14,Centro,Laura Gómez,Redes,Router WiFi,1.0,230000,0.05,218500.0,162329.55,162329.55,56170.45,Tarjeta crédito
+V00870,2026-09-27,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,3.0,320000,0.05,912000.0,237659.42,712978.26,199021.74,PSE
+V01357,2026-07-08,Sur,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,552314.15,552314.15,68685.85,Efectivo
+V00893,2026-05-14,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,560079.06,560079.06,196520.94,PSE
+V00874,2026-02-27,Centro,Laura Gómez,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,31723.25,31723.25,13276.75,Transferencia
+V00614,2026-03-06,Sur,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,37960.43,37960.43,10039.57,Tarjeta crédito
+V01101,2026-10-22,Centro,Santiago Díaz,Monitores,Monitor 27 pulgadas,3.0,980000,0.03,2851800.0,697800.09,2093400.27,758399.73,Efectivo
+V00389,2026-03-03,Sur,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,844453.27,844453.27,305546.73,Efectivo
+V00937,2026-09-11,Norte,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,467538.75,467538.75,222461.25,Transferencia
+V00407,2026-07-22,Norte,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.05,741000.0,551172.39,551172.39,189827.61,Transferencia
+V00795,2026-11-19,Sur,,Redes,Router WiFi,1.0,230000,0.03,223100.0,183837.19,183837.19,39262.81,Transferencia
+V00716,2026-05-21,Norte,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2352664.05,2352664.05,747335.95,Transferencia
+V01135,2026-03-31,Norte,Julián Pérez,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,2264768.32,4529536.64,1670463.36,Transferencia
+V01024,2026-06-12,Norte,Camila Torres,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,130668.4,130668.4,34331.6,Efectivo
+V01056,2026-01-27,Norte,Julián Pérez,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,104141.07,104141.07,44358.93,Transferencia
+V01286,2026-06-08,Centro,Camila Torres,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,30654.82,30654.82,17345.18,Tarjeta crédito
+V00247,2026-12-19,Sur,Laura Gómez,Accesorios,Diadema USB,2.0,125000,0.03,242500.0,92092.55,184185.1,58314.9,PSE
+V00146,2026-10-04,Norte,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,261601.75,261601.75,58398.25,Efectivo
+V01367,2026-02-26,Centro,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,326048.09,326048.09,71651.91,Transferencia
+V01153,2026-01-22,Centro,Andrés Ruiz,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,2334499.81,4668999.62,1531000.38,PSE
+V01348,2026-11-08,Sur,Laura Gómez,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,234301.36,234301.36,85698.64,PSE
+V00623,2026-09-02,Norte,Laura Gómez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.03,620800.0,259005.28,518010.56,102789.44,Transferencia
+V01437,2026-03-01,Norte,Laura Gómez,Redes,Router WiFi,1.0,230000,0.03,223100.0,167879.07,167879.07,55220.93,PSE
+V00461,2026-12-06,Norte,Natalia Rojas,Almacenamiento,Memoria USB 64GB,2.0,48000,0.0,96000.0,34670.53,69341.06,26658.94,PSE
+V00487,2026-12-09,Norte,Andrés Ruiz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1928263.76,1928263.76,521736.24,Efectivo
+V01391,2026-10-15,Centro,Laura Gómez,Monitores,Monitor 27 pulgadas,3.0,980000,0.05,2793000.0,738003.9,2214011.7,578988.3,Tarjeta crédito
+V00091,2026-01-08,Sur,Natalia Rojas,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1869281.68,1869281.68,980718.32,Tarjeta débito
+V01230,2026-01-27,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,625423.34,625423.34,354576.66,PSE
+V00493,2026-03-23,Centro,Julián Pérez,Redes,Router WiFi,1.0,230000,0.1,207000.0,176014.91,176014.91,30985.09,PSE
+V00171,2026-06-16,Centro,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.0,65000.0,45565.42,45565.42,19434.58,Transferencia
+V00057,2026-06-05,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,322565.46,322565.46,66934.54,Transferencia
+V00405,2026-10-28,Norte,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.1,2070000.0,732329.07,1464658.14,605341.86,Efectivo
+V00600,2026-08-23,Centro,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.1,2205000.0,1899192.94,1899192.94,305807.06,PSE
+V01016,2026-06-22,Norte,Julián Pérez,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,817046.12,1634092.24,550907.76,PSE
+V00098,2026-03-22,Centro,Julián Pérez,Redes,Router WiFi,1.0,230000,0.0,230000.0,167991.64,167991.64,62008.36,Transferencia
+V00827,2026-03-12,Sur,Julián Pérez,Almacenamiento,Disco externo 2TB,2.0,410000,0.03,795400.0,292228.37,584456.74,210943.26,Tarjeta débito
+V01141,2026-05-05,Norte,Laura Gómez,Redes,Router WiFi,2.0,230000,0.03,446200.0,176440.55,352881.1,93318.9,Tarjeta crédito
+V01226,2026-08-08,Centro,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,732001.43,732001.43,383498.57,Tarjeta débito
+V00480,2026-01-20,Norte,Santiago Díaz,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,312511.03,312511.03,97488.97,Tarjeta crédito
+V00324,2026-01-04,Norte,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,265310.14,265310.14,144689.86,PSE
+V01218,2026-01-05,Centro,Julián Pérez,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2171282.21,6513846.63,2786153.37,Transferencia
+V01310,2026-06-12,Centro,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.1,288000.0,245941.53,245941.53,42058.47,Transferencia
+V00099,2026-12-28,Norte,Santiago Díaz,Redes,Adaptador de red,1.0,65000,0.0,65000.0,43309.19,43309.19,21690.81,Transferencia
+V01135,2026-03-31,Norte,Julián Pérez,Computadores,Portátil HP,2.0,3100000,0.0,6200000.0,2264768.32,4529536.64,1670463.36,Transferencia
+V00425,2026-05-16,Centro,Andrés Ruiz,Redes,Adaptador de red,2.0,65000,0.0,130000.0,46106.19,92212.38,37787.62,Efectivo
+V00297,2026-01-09,Norte,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,126761.33,126761.33,38238.67,PSE
+V00738,2026-06-29,Sur,Camila Torres,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1620222.92,3240445.84,1659554.16,Tarjeta crédito
+V01383,2026-07-02,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,3.0,980000,0.1,2646000.0,802441.06,2407323.18,238676.82,Tarjeta débito
+V00903,2026-06-12,Norte,Natalia Rojas,Accesorios,Teclado inalámbrico,2.0,95000,0.05,180500.0,59322.49,118644.98,61855.02,Transferencia
+V00602,2026-08-30,Sur,Camila Torres,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,83428.48,83428.48,41571.52,Tarjeta crédito
+V01000,2026-10-03,Norte,Julián Pérez,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,117818.39,235636.78,134363.22,Tarjeta débito
+V01325,2026-11-22,Norte,Santiago Díaz,Monitores,Monitor 27 pulgadas,3.0,980000,0.05,2793000.0,691704.08,2075112.24,717887.76, efectivo
+V00396,2026-07-10,Norte,Santiago Díaz,Computadores,Portátil Lenovo,3.0,2850000,0.05,8122500.0,2002442.38,6007327.14,2115172.86,Efectivo
+V00427,2026-07-12,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,676441.31,676441.31,274158.69,PSE
+V01420,2026-07-11,Sur,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.1,43200.0,30459.66,$ 30.460,12740.34,Efectivo
+V01039,2026-11-29,Sur,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.05,2185000.0,731664.22,1463328.44,721671.56,PSE
+V00253,2026-12-21,Norte,Natalia Rojas,Accesorios,Diadema USB,2.0,125000,0.1,225000.0,94518.65,189037.3,35962.7,Transferencia
+V00239,2026-12-01,Sur,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.05,2707500.0,2269933.5,2269933.5,437566.5,Tarjeta crédito
+V01145,2026-09-14,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,3.0,780000,0.0,2340000.0,591526.54,1774579.62,565420.38,Transferencia
+V00845,2026-08-14,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,507084.47,507084.47,182915.53,Tarjeta débito
+V00846,2026-08-18,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,448216.3,896432.6,483567.4,PSE
+V00555,2026-10-17,Sur,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,234646.86,234646.86,85353.14,Transferencia
+V01221,2026-01-03,Norte,Santiago Díaz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,884830.95,884830.95,265169.05,Tarjeta débito
+V00546,2026-04-10,Norte,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,437433.63,437433.63,218066.37,Transferencia
+V00251,2026-12-28,Centro,Natalia Rojas,Impresoras,Impresora láser,3.0,1150000,0.1,3105000.0,880302.48,2640907.44,464092.56,Tarjeta débito
+V00740,2026-07-16,Centro,Laura Gómez,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,1795759.93,1795759.93,769240.07,Transferencia
+V00965,2026-08-26,Sur,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.03,2376500.0,1721379.51,1721379.51,655120.49,PSE
+V00199,2026-03-18,Sur,Santiago Díaz,Almacenamiento,Disco SSD 1TB,3.0,320000,0.0,960000.0,214779.13,644337.39,315662.61,PSE
+V00898,2026-06-30,Norte,Camila Torres,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,854896.13,854896.13,260603.87,Efectivo
+V01298,2026-12-16,Centro,Natalia Rojas,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,147164.12,147164.12,37835.88,Efectivo
+V01425,2026-09-14,Norte,Camila Torres,Impresoras,Impresora multifuncional,3.0,780000,0.05,2223000.0,612701.82,1838105.46,384894.54,PSE
+V00990,2026-05-30,Sur,Julián Pérez,Redes,Router WiFi,3.0,230000,0.0,690000.0,149823.5,449470.5,240529.5,PSE
+V01041,2026-08-16,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,557002.2,557002.2,132997.8,Efectivo
+V01183,2026-12-19,Sur,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,495230.37,495230.37,174069.63,Transferencia
+V00244,2026-06-20,Norte,Natalia Rojas,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,30133.57,30133.57,17866.43,Transferencia
+V00067,2026-03-20,Sur,Andrés Ruiz,Accesorios,Teclado inalámbrico,1.0,$ 95.000,0.0,95000.0,66177.67,66177.67,28822.33,Efectivo
+V01403,2026-09-11,Centro,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.05,218500.0,176659.51,176659.51,41840.49,Tarjeta débito
+V00934,2026-02-15,Norte,Andrés Ruiz,Computadores,PC Escritorio,2.0,2450000,0.1,4410000.0,$ 1.631.067,3262133.1,1147866.9,Tarjeta crédito
+V00360,2026-08-23,Sur,Santiago Díaz,Impresoras,Impresora láser,2.0,1150000,0.1,2070000.0,734422.58,1468845.16,601154.84,Tarjeta crédito
+V00096,2026-10-29,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,665881.21,665881.21,284718.79,PSE
+V01427,2026-11-04,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,652792.41,652792.41,297807.59,Efectivo
+V01441,2026-12-03,Centro,Laura Gómez,Accesorios,Mouse óptico,2.0,45000,0.03,87300.0,33818.25,67636.5,19663.5,Tarjeta crédito
+V00522,2026-11-28,Norte,Natalia Rojas,Monitores,Monitor 27 pulgadas,3.0,980000,0.1,2646000.0,745707.3,2237121.9,408878.1,PSE
+V00975,2026-04-14,Norte,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,847602.04,847602.04,267897.96,Transferencia
+V00666,2026-09-26,Centro,Camila Torres,Computadores,PC Escritorio,2.0,2450000,0.03,4753000.0,1545522.69,3091045.38,1661954.62,PSE
+V00362,2026-12-16,Centro,Laura Gómez,Accesorios,Mouse óptico,2.0,45000,0.03,87300.0,34994.73,69989.46,17310.54,Efectivo
+V00485,2026-07-03,Sur,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.05,608000.0,260679.66,521359.32,86640.68,Tarjeta crédito
+V01176,2026-08-05,Sur,Julián Pérez,Accesorios,Mouse óptico,5.0,45000,0.05,213750.0,31430.57,157152.85,56597.15,Tarjeta crédito
+V01281,2026-04-05,Sur,Natalia Rojas,Redes,Router WiFi,1.0,230000,0.0,230000.0,152669.69,152669.69,77330.31,PSE
+V00312,2026-02-09,Norte,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,2.0,320000,0.1,576000.0,250937.75,501875.5,74124.5,PSE
+V00843,2026-05-26,Norte,Andrés Ruiz,Impresoras,Impresora láser,4.0,1150000,0.0,4600000.0,747117.82,2988471.28,1611528.72,tarjeta crédito
+V00414,2026-07-18,Norte,Andrés Ruiz,Accesorios,Teclado inalámbrico,2.0,95000,0.0,190000.0,69838.15,139676.3,50323.7,Tarjeta débito
+V01158,2026-11-23,Norte,Laura Gómez,Impresoras,Impresora láser,1.0,1150000,0.1,$ 1.035.000,756225.04,756225.04,278774.96,Tarjeta crédito
+V00032,2026-10-12,Sur,Santiago Díaz,Accesorios,Webcam HD,2.0,165000,0.1,297000.0,135148.95,270297.9,26702.1,
+V00766,2026-12-06,Sur,Laura Gómez,Almacenamiento,Disco externo 2TB,1.0,410000,0.03,397700.0,305914.35,305914.35,91785.65,PSE
+V00459,2026-11-08,Norte,Santiago Díaz,Redes,Router WiFi,2.0,230000,0.0,460000.0,152893.42,305786.84,154213.16,Tarjeta crédito
+V01186,2026-12-22,Sur,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.05,4655000.0,1753954.2,3507908.4,1147091.6,PSE
+V00340,2026-11-19,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,4.0,48000,0.0,192000.0,37418.46,149673.84,42326.16,Transferencia
+V00287,2026-10-30,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,716716.75,716716.75,263283.25,Transferencia
+V01273,2026-03-12,Centro,Santiago Díaz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,30296.31,30296.31,17703.69,Tarjeta débito
+V00800,2026-12-26,Sur,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.05,218500.0,144706.88,144706.88,73793.12,Efectivo
+V00950,2026-03-05,Norte,,Impresoras,Impresora láser,1.0,1150000,0.1,1035000.0,912382.24,912382.24,122617.76,Tarjeta débito
+V00140,2026-12-23,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,520327.1,520327.1,169672.9,PSE
+V00849,2026-08-15,Norte,Santiago Díaz,Almacenamiento,Disco externo 2TB,1.0,410000,0.05,389500.0,313940.59,313940.59,75559.41,Efectivo
+V01026,2026-01-30,Norte,Julián Pérez,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,511907.42,511907.42,268092.58,Efectivo
+V01232,2026-08-03,Centro,Camila Torres,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,76816.98,76816.98,18183.02,Efectivo
+V01139,2026-03-05,Norte,Natalia Rojas,Redes,Adaptador de red,1.0,65000,0.0,65000.0,53202.14,53202.14,11797.86,Tarjeta débito
+V00901,2026-06-06,sur ,Camila Torres,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,620438.05,1240876.1,523123.9,Tarjeta débito
+V00732,2026-09-05,Sur,Natalia Rojas,Computadores,Portátil HP,3.0,3100000,0.0,9300000.0,2039931.24,6119793.72,3180206.28,Tarjeta crédito
+V00265,2026-08-23,Sur,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,672414.08,672414.08,307585.92,Tarjeta débito
+V00275,2026-01-29,Norte,Andrés Ruiz,Redes,Adaptador de red,1.0,65000,0.05,61750.0,46091.27,46091.27,15658.73,PSE
+V01095,2026-11-05,Norte,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1923972.67,3847945.34,1052054.66,Tarjeta débito
+V00445,2026-10-29,Sur,Laura Gómez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,31182.72,31182.72,16817.28,Efectivo
+V00040,2026-12-08,Sur,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,297573.14,297573.14,71426.86,Efectivo
+V01123,2026-11-24,Sur,Andrés Ruiz,Computadores,PC Escritorio,3.0,2450000,0.03,$ 7.129.500,1706361.99,5119085.97,2010414.03,PSE
+V01265,2026-12-05,Norte,Camila Torres,Accesorios,Diadema USB,3.0,125000,0.0,375000.0,100405.86,301217.58,73782.42,Efectivo
+V00022,2026-06-09,Norte,Santiago Díaz,Impresoras,Impresora multifuncional,4.0,780000,0.1,2808000.0,591219.35,2364877.4,443122.6,Tarjeta crédito
+V00706,2026-10-17,Sur,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,38517.63,38517.63,9482.37,Tarjeta débito
+V00518,2026-02-01,Sur,Camila Torres,Accesorios,Mouse óptico,5.0,45000,0.1,202500.0,30155.05,150775.25,51724.75,Tarjeta débito
+V01174,2026-12-27,Norte,Laura Gómez,Accesorios,Webcam HD,2.0,165000,0.0,330000.0,118635.84,237271.68,92728.32,Tarjeta crédito
+V00355,2026-10-03,Centro,Camila Torres,Monitores,Monitor 24 pulgadas,2.0,690000,0.05,1311000.0,466589.73,933179.46,377820.54,Tarjeta crédito
+V00298,2026-04-28,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,270287.73,270287.73,139712.27,Tarjeta débito
+V01077,2026-07-11,Norte,Natalia Rojas,Almacenamiento,Memoria USB 64GB,2.0,48000,0.1,86400.0,36970.91,73941.82,12458.18,Transferencia
+V00840,2026-09-24,Sur,Camila Torres,Computadores,Portátil Lenovo,3.0,2850000,0.0,8550000.0,2242920.09,$ 6.728.760,1821239.73,Transferencia
+V01223,2026-12-16,Sur,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,839528.44,839528.44,275971.56,Tarjeta crédito
+V00925,2026-07-21,Norte,Camila Torres,Almacenamiento,Disco SSD 1TB,3.0,320000,0.03,931200.0,198903.43,596710.29,334489.71,Efectivo
+V00123,2026-01-29,Norte,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,490774.59,981549.18,578450.82,Tarjeta crédito
+V01228,2026-09-15,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,745024.41,1490048.82,469951.18,Tarjeta débito
+V01092,2026-03-20,Norte,Natalia Rojas,Accesorios,Teclado inalámbrico,2.0,95000,0.0,190000.0,76420.74,152841.48,37158.52,PSE
+V01248,2026-01-30,Sur,Laura Gómez,Accesorios,Mouse óptico,1.0,45000,0.05,42750.0,30554.06,30554.06,12195.94,Tarjeta crédito
+V01152,2026-09-06,Sur,Laura Gómez,Accesorios,Teclado inalámbrico,1.0,95000,0.05,90250.0,63360.82,63360.82,26889.18,Efectivo
+V01164,2026-05-24,Centro,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,624413.17,624413.17,155586.83,
+V00418,2026-06-15,Centro,Laura Gómez,Accesorios,Mouse óptico,3.0,45000,0.0,135000.0,34352.44,103057.32,31942.68,Tarjeta débito
+V00967,2026-12-27,Norte,Camila Torres,Monitores,Monitor 24 pulgadas,3.0,690000,0.0,2070000.0,439294.1,1317882.3,752117.7,PSE
+V01243,2026-01-02,Centro,Natalia Rojas,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,760592.66,760592.66,389407.34,Tarjeta débito
+V00158,2026-03-21,Sur,Julián Pérez,Accesorios,Diadema USB,1.0,125000,0.05,118750.0,90185.31,90185.31,28564.69,Tarjeta débito
+V01119,2026-05-23,Sur,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,1962930.1,1962930.1,1137069.9,Tarjeta crédito
+V01280,2026-02-17,Sur,Julián Pérez,Redes,Router WiFi,1.0,230000,0.0,230000.0,155104.07,155104.07,74895.93,Tarjeta débito
+V01064,2026-11-24,Centro,Laura Gómez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,562558.49,562558.49,127441.51,Tarjeta crédito
+V01155,2026-05-03,Norte,Santiago Díaz,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,102486.13,204972.26,45027.74,Transferencia
+V00607,2026-01-31,Centro,Camila Torres,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,310824.54,310824.54,99175.46,Transferencia
+V00190,2026-03-26,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,534211.5,534211.5,86788.5,Efectivo
+V00590,2026-10-22,Norte,Santiago Díaz,Computadores,PC Escritorio,4.0,2450000,0.05,9310000.0,1917442.2,7669768.8,1640231.2,Transferencia
+V00761,2026-12-23,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.03,669300.0,546501.08,546501.08,122798.92,PSE
+V01063,2026-12-03,Sur,Andrés Ruiz,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,90442.01,90442.01,34557.99,
+V00243,2026-07-07,Centro,Andrés Ruiz,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,504780.79,504780.79,185219.21,PSE
+V00885,2026-12-12,Norte,Santiago Díaz,Computadores,Portátil HP,4.0,3100000,0.0,12400000.0,2033164.32,8132657.28,4267342.72,Efectivo
+V00621,2026-08-15,Norte,Camila Torres,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,97617.69,97617.69,27382.31,Transferencia
+V00651,2026-11-12,Norte,Natalia Rojas,Accesorios,Webcam HD,3.0,165000,0.1,445500.0,104223.9,312671.7,132828.3,Efectivo
+V00504,2026-11-14,Sur,Julián Pérez,Accesorios,Teclado inalámbrico,3.0,95000,0.03,276450.0,65207.48,195622.44,80827.56,Tarjeta crédito
+V00923,2026-11-07,Centro,Santiago Díaz,Impresoras,Impresora láser,3.0,1150000,0.0,3450000.0,861441.45,2584324.35,865675.65,Efectivo
+V00160,2026-11-08,Sur,Santiago Díaz,Almacenamiento,Disco externo 2TB,2.0,410000,0.1,738000.0,299852.66,599705.32,138294.68,Tarjeta crédito
+V00883,2026-09-10,Centro,Julián Pérez,Accesorios,Diadema USB,2.0,125000,0.0,250000.0,79556.2,159112.4,90887.6,Tarjeta crédito
+V00538,2026-07-03,Sur,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.1,4410000.0,1934643.11,3869286.22,540713.78,Tarjeta crédito
+V00241,2026-07-05,Sur,Camila Torres,Accesorios,Teclado inalámbrico,1.0,95000,0.05,90250.0,69574.52,69574.52,20675.48,Efectivo
+V00014,2026-03-20,Sur,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,38026.59,38026.59,9973.41,Transferencia
+V00476,2026-06-26,Norte,Andrés Ruiz,Redes,Router WiFi,2.0,230000,0.0,460000.0,153008.22,306016.44,153983.56,Efectivo
+V01395,2026-02-13,Norte,Natalia Rojas,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,30609.56,30609.56,14390.44,Transferencia
+V00929,2026-11-25,Sur,Andrés Ruiz,Redes,Switch 8 puertos,1.0,185000,0.0,185000.0,142893.09,142893.09,42106.91,Transferencia
+V01339,2026-08-28,Sur,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,517765.59,$ 517.766,137734.41,Transferencia
+V01345,2026-04-06,Norte,Andrés Ruiz,monitores ,Portátil Lenovo,1.0,2850000,0.0,2850000.0,2011750.48,2011750.48,838249.52,Efectivo
+V00796,2026-04-09,Centro,Santiago Díaz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1587572.05,1587572.05,862427.95,PSE
+V00356,2026-12-14,Centro,Andrés Ruiz,Accesorios,Diadema USB,4.0,125000,0.05,475000.0,102137.21,408548.84,66451.16,Transferencia
+V01059,2026-11-01,Sur,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,736618.62,1473237.24,826762.76,PSE
+V00335,2026-10-29,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,758979.08,758979.08,191620.92,Tarjeta débito
+V00689,2026-03-16,Sur,Laura Gómez,Almacenamiento,Disco externo 2TB,4.0,410000,0.0,1640000.0,269299.09,1077196.36,562803.64,Tarjeta crédito
+V00185,2026-03-08,Sur,Santiago Díaz,Accesorios,Diadema USB,4.0,125000,0.1,450000.0,94053.38,376213.52,73786.48,Efectivo
+V00824,2026-12-23,Centro,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.03,3007000.0,2424024.24,2424024.24,582975.76,Transferencia
+V01378,2026-01-05,Sur,Camila Torres,Computadores,Portátil Lenovo,4.0,2850000,0.0,11400000.0,1864313.31,7457253.24,3942746.76,Transferencia
+V01350,2026-03-05,Norte,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,809884.57,809884.57,340115.43,PSE
+V01002,2026-05-04,Norte,Santiago Díaz,Computadores,Portátil Lenovo,3.0,2850000,0.05,8122500.0,2104727.05,6314181.15,1808318.85,Transferencia
+V00188,2026-06-01,Centro,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,107413.19,107413.19,57586.81,PSE
+V00942,2026-11-07,Sur,Natalia Rojas,Computadores,Portátil HP,4.0,3100000,0.03,12028000.0,2485100.45,9940401.8,2087598.2,Efectivo
+V00285,2026-01-29,Centro,Natalia Rojas,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,502286.85,502286.85,187713.15,Tarjeta crédito
+V00900,2026-01-29,Sur,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,547861.02,547861.02,232138.98,Tarjeta débito
+V01436,2026-09-04,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.1,1764000.0,611146.59,1222293.18,541706.82,Transferencia
+V00166,2026-10-31,Norte,Natalia Rojas,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2342495.09,2342495.09,757504.91,Tarjeta crédito
+V00348,2026-07-16,Sur,Natalia Rojas,Computadores,Portátil HP,4.0,3100000,0.03,12028000.0,2006651.52,8026606.08,4001393.92,Transferencia
+V00299,2026-11-25,Sur,Julián Pérez,Impresoras,Impresora láser,1.0,1150000,0.03,1115500.0,935296.9,935296.9,180203.1,Transferencia
+V00536,2026-05-13,Norte,Julián Pérez,Monitores,Monitor 27 pulgadas,2.0,980000,0.05,1862000.0,768637.39,1537274.78,324725.22,Transferencia
+V00230,2026-11-06,Norte,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.1,369000.0,305407.29,305407.29,63592.71,Efectivo
+V00042,2026-09-16,Norte,Camila Torres,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,774770.91,774770.91,107229.09,Efectivo
+V00869,2026-03-25,Centro,,Almacenamiento,Memoria USB 64GB,1.0,48000,0.03,46560.0,33715.15,33715.15,12844.85,Tarjeta débito
+V00749,2026-08-11,Sur,Camila Torres,Impresoras,Impresora multifuncional,1.0,780000,0.1,702000.0,575791.35,575791.35,126208.65,PSE
+V01413,2026-12-28,Sur,Julián Pérez,Computadores,Portátil Lenovo,1.0,2850000,0.05,2707500.0,1887144.68,1887144.68,820355.32,PSE
+V00447,2026-03-15,Sur,Natalia Rojas,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,276783.96,276783.96,133216.04,Transferencia
+V00350,2026-08-23,Sur,Santiago Díaz,Accesorios,Teclado inalámbrico,1.0,95000,0.05,90250.0,64384.74,64384.74,25865.26,Transferencia
+V00046,2026-12-08,Centro,Camila Torres,Accesorios,Teclado inalámbrico,3.0,95000,0.0,285000.0,71859.27,215577.81,69422.19,PSE
+V01418,2026-09-13,Sur,Julián Pérez,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1844977.88,1844977.88,605022.12,Tarjeta crédito
+V01440,2026-06-10,Norte,Natalia Rojas,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1928079.71,1928079.71,921920.29,Tarjeta débito
+V00109,2026-07-05,Sur,Julián Pérez,Redes,Adaptador de red,1.0,65000,0.0,65000.0,42738.57,42738.57,22261.43,Transferencia
+V00030,2026-05-02,Centro,Julián Pérez,Computadores,PC Escritorio,5.0,2450000,0.0,12250000.0,1993808.17,9969040.85,2280959.15,Transferencia
+V00182,2026-06-23,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,683533.65,683533.65,296466.35,Efectivo
+V00622,2026-03-11,Norte,Camila Torres,Accesorios,Mouse óptico,1.0,45000,0.0,45000.0,32609.85,32609.85,12390.15,Transferencia
+V00635,2026-06-02,Centro,Camila Torres,Redes,Adaptador de red,1.0,65000,0.0,65000.0,46555.98,46555.98,18444.02,Efectivo
+V00105,2026-11-30,Norte,Camila Torres,Redes,Switch 8 puertos,2.0,185000,0.0,370000.0,132108.53,264217.06,105782.94,Tarjeta débito
+V00061,2026-12-23,Norte,Julián Pérez,Computadores,Portátil HP,1.0,3100000,0.1,2790000.0,2278915.96,2278915.96,511084.04,Transferencia
+V00659,2026-09-23,Centro,Camila Torres,Impresoras,Impresora multifuncional,2.0,780000,0.0,1560000.0,576539.0,1153078.0,406922.0,Efectivo
+V01108,2026-01-06,Norte,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,804235.1,1608470.2,691529.8,Tarjeta débito
+V00491,2026-02-17,Norte,Camila Torres,Accesorios,Diadema USB,3.0,125000,0.05,356250.0,84207.73,252623.19,103626.81,Tarjeta débito
+V00316,2026-07-14,Centro,Natalia Rojas,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,121633.88,121633.88,26866.12,Tarjeta crédito
+V00382,2026-03-03,Centro,Santiago Díaz,Computadores,Portátil HP,2.0,3100000,0.1,5580000.0,2381208.07,4762416.14,817583.86,Tarjeta débito
+V00423,2026-11-10,Centro,Santiago Díaz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,627281.96,627281.96,152718.04,PSE
+V01423,2026-12-09,Centro,Andrés Ruiz,Almacenamiento,Disco SSD 1TB,1.0,320000,0.0,320000.0,238663.4,238663.4,81336.6,Efectivo
+V00446,2026-07-30,Norte,Julián Pérez,Almacenamiento,Disco SSD 1TB,2.0,320000,0.05,608000.0,254728.69,509457.38,98542.62,Transferencia
+V00664,2026-10-23,Norte,Laura Gómez,Computadores,PC Escritorio,2.0,2450000,0.0,4900000.0,1877086.79,3754173.58,1145826.42,Efectivo
+V01025,2026-05-11,Centro,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1849099.52,1849099.52,1000900.48,Tarjeta crédito
+V00780,2026-01-06,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,2.0,980000,0.0,1960000.0,669000.89,1338001.78,621998.22,Efectivo
+V00627,2026-05-29,Centro,Santiago Díaz,Accesorios,Webcam HD,1.0,165000,0.0,165000.0,108319.44,108319.44,56680.56,Transferencia
+V01113,2026-12-04,Centro,Julián Pérez,Redes,Router WiFi,3.0,230000,0.05,655500.0,172086.56,516259.68,139240.32,Tarjeta crédito
+V01102,2026-07-20,Sur,Andrés Ruiz,Accesorios,Webcam HD,1.0,165000,0.1,148500.0,128447.44,128447.44,$ 20.053,Transferencia
+V00269,2026-12-08,Centro,Julián Pérez,Computadores,Portátil HP,2.0,3100000,0.1,5580000.0,2068507.6,4137015.2,1442984.8,Tarjeta crédito
+V00930,2026-06-10,Sur,Laura Gómez,Redes,Router WiFi,1.0,230000,0.0,230000.0,171501.63,171501.63,58498.37,Efectivo
+V01148,2026-08-02,Sur,Camila Torres,Computadores,Portátil Lenovo,1.0,2850000,0.1,2565000.0,2005168.58,$ 2.005.169,559831.42,Transferencia
+V01322,2026-12-04,Norte,Camila Torres,Computadores,Portátil HP,2.0,3100000,0.05,5890000.0,2097834.74,4195669.48,1694330.52,Transferencia
+V01120,2026-11-03,Norte,Laura Gómez,Computadores,Portátil Lenovo,3.0,2850000,0.03,8293500.0,1938874.52,5816623.56,2476876.44,PSE
+V00012,2026-05-16,Centro,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,697534.96,697534.96,184465.04,PSE
+V00115,2026-10-28,Sur,Santiago Díaz,Accesorios,Diadema USB,3.0,125000,0.0,375000.0,95651.27,286953.81,88046.19,Transferencia
+V00844,2026-12-21,Sur,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,772109.01,772109.01,207890.99,Tarjeta débito
+V01282,2026-07-27,Norte,Andrés Ruiz,Computadores,PC Escritorio,1.0,2450000,0.0,2450000.0,1838822.98,1838822.98,611177.02,Efectivo
+V00353,2026-03-02,Centro,Andrés Ruiz,Impresoras,Impresora láser,1.0,1150000,0.0,1150000.0,813986.08,813986.08,336013.92,PSE
+V00869,2026-03-25,Centro,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.03,46560.0,33715.15,33715.15,12844.85,Tarjeta débito
+V00774,2026-04-18,Sur,Santiago Díaz,Impresoras,Impresora multifuncional,2.0,780000,0.1,1404000.0,583061.65,1166123.3,237876.7,tarjeta crédito
+V00691,2026-11-10,Sur,Camila Torres,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,533017.75,533017.75,156982.25,PSE
+V00791,2026-07-26,Sur,Laura Gómez,Impresoras,Impresora multifuncional,1.0,780000,0.03,756600.0,558189.75,558189.75,198410.25,PSE
+V00532,2026-04-09,Norte,Natalia Rojas,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,38383.5,38383.5,9616.5,Efectivo
+V00868,2026-06-30,Centro,Laura Gómez,Redes,Adaptador de red,2.0,65000,0.0,130000.0,47247.46,94494.92,35505.08,Tarjeta débito
+V00170,2026-10-22,Norte,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,618089.16,618089.16,161910.84,Transferencia
+V00240,2026-05-16,Sur,Camila Torres,Almacenamiento,Disco SSD 1TB,3.0,320000,0.03,931200.0,206971.84,620915.52,310284.48,Transferencia
+V01302,2026-11-06,Norte,Andrés Ruiz,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,533096.44,533096.44,246903.56,Transferencia
+V01185,2026-11-25,Sur,Natalia Rojas,Accesorios,Teclado inalámbrico,1.0,95000,0.0,95000.0,61218.98,61218.98,33781.02,Tarjeta débito
+V00074,2026-06-29,Centro,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.05,2945000.0,1954293.08,1954293.08,990706.92,Efectivo
+V01087,2026-03-18,Norte,Andrés Ruiz,Redes,Router WiFi,1.0,230000,0.05,218500.0,188106.63,188106.63,30393.37,Tarjeta débito
+V00762,2026-07-16,Norte,Andrés Ruiz,Monitores,Monitor 27 pulgadas,1.0,980000,0.05,931000.0,768334.0,768334.0,162666.0,Tarjeta débito
+V00741,,Sur,Julián Pérez,Impresoras,Impresora multifuncional,2.0,780000,0.05,1482000.0,581797.43,1163594.86,318405.14,PSE
+V00751,2026-04-01,Norte,Julián Pérez,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,37651.42,37651.42,10348.58,Efectivo
+V00742,2026-12-10,Sur,Laura Gómez,Accesorios,Diadema USB,1.0,125000,0.0,125000.0,$ 95.322,$ 95.322,29677.53,Transferencia
+V00831,2026-07-07,Norte,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.03,2764500.0,2119906.07,2119906.07,644593.93,PSE
+V00048,2026-05-08,Norte,Andrés Ruiz,Redes,Switch 8 puertos,2.0,185000,0.03,358900.0,144382.7,288765.4,70134.6,Efectivo
+V00763,2026-09-14,Norte,Julián Pérez,Impresoras,Impresora multifuncional,2.0,780000,0.1,1404000.0,520532.99,1041065.98,362934.02,PSE
+V00592,2026-04-23,Sur,Santiago Díaz,Computadores,Portátil HP,1.0,3100000,0.0,3100000.0,2159257.41,2159257.41,940742.59,Tarjeta débito
+V00808,2026-01-20,Sur,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.0,48000.0,35621.16,35621.16,12378.84,Transferencia
+V01084,2026-02-06,Norte,Laura Gómez,Redes,Router WiFi,2.0,230000,0.0,460000.0,147126.82,294253.64,165746.36,PSE
+V00506,2026-03-26,Norte,Andrés Ruiz,Almacenamiento,Disco externo 2TB,1.0,410000,0.0,410000.0,257953.81,257953.81,152046.19,Transferencia
+V01045,2026-03-07,Sur,Laura Gómez,Redes,Adaptador de red,2.0,65000,0.0,130000.0,41149.69,82299.38,47700.62,Tarjeta débito
+V01449,2026-10-05,Norte,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.1,882000.0,667409.02,667409.02,214590.98,PSE
+V00653,2026-10-19,Sur,Andrés Ruiz,Almacenamiento,Memoria USB 64GB,1.0,48000,0.05,45600.0,36066.01,36066.01,9533.99,PSE
+V00193,2026-08-03,Centro,Andrés Ruiz,Impresoras,Impresora láser,2.0,1150000,0.03,2231000.0,828668.54,1657337.08,573662.92,PSE
+V01240,2026-09-26,Sur,Laura Gómez,Impresoras,Impresora multifuncional,3.0,780000,0.0,2340000.0,558920.02,$ 1.676.760,663239.94,Tarjeta débito
+V00245,2026-07-21,Sur,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.05,655500.0,471757.14,471757.14,183742.86,Tarjeta crédito
+V01388,2026-05-29,Sur,Natalia Rojas,Impresoras,Impresora multifuncional,1.0,780000,0.0,780000.0,565217.04,565217.04,214782.96,Tarjeta débito
+V00060,2026-01-24,Centro,Julián Pérez,Monitores,Monitor 27 pulgadas,1.0,980000,0.0,980000.0,636481.38,636481.38,343518.62,PSE
+V01246,2026-05-19,Centro,Santiago Díaz,,Router WiFi,4.0,230000,0.0,920000.0,185253.41,741013.64,178986.36,Tarjeta débito
+V00177,2026-05-21,Sur,Laura Gómez,Monitores,Monitor 27 pulgadas,1.0,980000,0.03,950600.0,731351.48,731351.48,219248.52,Tarjeta crédito
+V00450,2026-06-14,Norte,Santiago Díaz,Monitores,Monitor 24 pulgadas,1.0,690000,0.1,621000.0,488949.26,488949.26,132050.74,Transferencia
+V00056,2026-08-04,Sur,Julián Pérez,Accesorios,Webcam HD,2.0,165000,0.05,313500.0,106500.5,213001.0,100499.0,Tarjeta débito
+V01279,2026-05-13,Sur,Natalia Rojas,Impresoras,Impresora láser,2.0,1150000,0.03,2231000.0,840455.86,1680911.72,550088.28,Tarjeta crédito
+V00920,2026-08-05,Centro,Andrés Ruiz,Redes,Switch 8 puertos,3.0,185000,0.1,499500.0,123429.71,370289.13,$ 129.211,Efectivo
+V01410,2026-08-06,Centro,Laura Gómez,Impresoras,Impresora láser,2.0,1150000,0.0,2300000.0,819711.65,1639423.3,660576.7,Tarjeta crédito
+V01222,2026-06-19,Centro,Andrés Ruiz,Computadores,Portátil Lenovo,1.0,2850000,0.0,2850000.0,1991891.22,1991891.22,858108.78,Tarjeta débito
+V01093,2026-07-20,Centro,Natalia Rojas,Almacenamiento,Disco externo 2TB,3.0,410000,0.03,1193100.0,270944.78,812834.34,380265.66,Transferencia
+V01193,2026-05-31,Sur,Natalia Rojas,Monitores,Monitor 27 pulgadas,1.0,980000,0.05,931000.0,784905.42,784905.42,146094.58,Transferencia
+V01210,2026-09-10,Centro,Julián Pérez,Monitores,Monitor 24 pulgadas,1.0,690000,0.0,690000.0,504274.05,504274.05,185725.95,PSE
+V01060,2026-09-04,Sur,Natalia Rojas,Monitores,Monitor 24 pulgadas,2.0,690000,0.0,1380000.0,476843.99,953687.98,426312.02,Transferencia
+V00642,2026-04-06,Sur,Camila Torres,Almacenamiento,Memoria USB 64GB,1.0,48000,0.03,46560.0,31581.85,31581.85,14978.15,Tarjeta crédito
